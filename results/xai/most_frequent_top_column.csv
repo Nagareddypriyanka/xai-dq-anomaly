@@ -1,0 +1,13 @@
+features,issue,top_column
+raw only,balance,"category (74%), type (13%), city (3%)"
+raw only,categorical,"category (31%), type (28%), payment_method (24%)"
+raw only,crossfield,"category (56%), state (20%), type (11%)"
+raw only,duplicate,"category (74%), type (14%), amount_log (2%)"
+raw only,missing,"category (42%), amount_log (13%), newbalanceOrig (12%)"
+raw only,numerical,"amount_log (85%), category (9%), amount_vs_average (3%)"
+with checks,balance,"abs_balance_diff (100%), is_repeat (0%)"
+with checks,categorical,"type_invalid (35%), payment_method_invalid (34%), category_invalid (31%)"
+with checks,crossfield,"city_state_mismatch (55%), hour_mismatch (45%)"
+with checks,duplicate,is_repeat (100%)
+with checks,missing,"newbalanceOrig_missing (22%), category_missing (20%), amount_missing (20%)"
+with checks,numerical,abs_balance_diff (100%)

@@ -1,0 +1,11 @@
+,,,spearman,spearman,top5_jaccard,top5_jaccard
+,,,mean,min,mean,min
+method,features,model,,,,
+LIME,raw only,Random Forest,0.86,0.71,0.78,0.43
+LIME,raw only,XGBoost,0.88,0.63,0.7,0.43
+LIME,with checks,Random Forest,0.93,0.72,0.79,0.43
+LIME,with checks,XGBoost,0.9,0.65,0.63,0.25
+SHAP,raw only,Random Forest,0.91,0.56,0.72,0.25
+SHAP,raw only,XGBoost,0.92,0.79,0.78,0.43
+SHAP,with checks,Random Forest,0.9,0.72,0.79,0.43
+SHAP,with checks,XGBoost,0.92,0.86,0.59,0.11

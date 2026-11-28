@@ -18,3 +18,38 @@ def test_top_feature_matches():
     assert top_feature_matches('type_invalid', 'categorical')
     assert not top_feature_matches('category_missing', 'categorical')
     assert not top_feature_matches('hour', 'balance')
+
+
+def test_parent_of_groups_onehot_but_keeps_checks():
+    from src.explain import parent_of
+    assert parent_of('city_Perth') == 'city'
+    assert parent_of('category_risk_high') == 'category_risk'
+    assert parent_of('category_Food') == 'category'
+    assert parent_of('category_invalid') == 'category_invalid'
+    assert parent_of('city_state_mismatch') == 'city_state_mismatch'
+    assert parent_of('city_missing') == 'city_missing'
+    assert parent_of('amount_log') == 'amount_log'
+
+
+def test_group_matrix_sums_absolute_values():
+    import numpy as np
+    from src.explain import group_matrix
+    g = group_matrix(np.array([[0.2, -0.3, 0.5]]), ['city_Perth', 'city_Sydney', 'amount_log'])
+    assert abs(g.loc[0, 'city'] - 0.5) < 1e-9 and abs(g.loc[0, 'amount_log'] - 0.5) < 1e-9
+
+
+def test_correctness_top1():
+    import pandas as pd
+    from src.explain import correctness
+    g = pd.DataFrame({'abs_balance_diff': [0.9, 0.1], 'hour': [0.1, 0.8]})
+    assert list(correctness(g, ['balance', 'balance'])) == [True, False]
+
+
+def test_grouped_permutation_importance_finds_the_signal():
+    import numpy as np, pandas as pd
+    from src.explain import grouped_permutation_importance
+    rng = np.random.default_rng(0)
+    X = pd.DataFrame({'abs_balance_diff': rng.random(500), 'hour': rng.random(500)})
+    y = (X['abs_balance_diff'] > 0.8).astype(int)
+    imp = grouped_permutation_importance(lambda Z: Z['abs_balance_diff'].values, X, y)
+    assert imp.index[0] == 'abs_balance_diff' and imp['hour'] == 0

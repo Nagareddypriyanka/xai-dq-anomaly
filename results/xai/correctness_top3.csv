@@ -1,0 +1,9 @@
+method,features,model,balance,categorical,crossfield,duplicate,missing,numerical,ALL
+LIME,raw only,Random Forest,0.0,0.97,0.89,0.0,0.93,0.33,0.52
+LIME,raw only,XGBoost,0.02,1.0,0.44,0.0,1.0,0.54,0.5
+LIME,with checks,Random Forest,1.0,0.52,0.79,0.79,0.24,1.0,0.72
+LIME,with checks,XGBoost,1.0,0.65,0.64,0.59,0.62,1.0,0.75
+SHAP,raw only,Random Forest,0.21,0.72,0.61,0.0,0.97,0.91,0.57
+SHAP,raw only,XGBoost,0.04,0.98,0.64,0.0,0.98,0.94,0.59
+SHAP,with checks,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+SHAP,with checks,XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,1.0

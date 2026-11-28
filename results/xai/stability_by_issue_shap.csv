@@ -1,0 +1,5 @@
+features,model,balance,categorical,crossfield,duplicate,missing,numerical
+raw only,Random Forest,0.61,0.85,0.79,0.71,0.72,0.63
+raw only,XGBoost,0.85,0.68,0.89,0.68,0.68,0.89
+with checks,Random Forest,0.8,0.93,0.74,0.76,0.71,0.78
+with checks,XGBoost,0.28,0.81,0.81,0.45,0.93,0.28

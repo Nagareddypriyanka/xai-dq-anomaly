@@ -1,0 +1,5 @@
+features,model,top1_agree,top3_jaccard
+raw only,Random Forest,0.13,0.24
+raw only,XGBoost,0.36,0.51
+with checks,Random Forest,0.34,0.5
+with checks,XGBoost,0.33,0.41
