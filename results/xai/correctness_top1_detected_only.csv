@@ -1,0 +1,21 @@
+method,features,model,balance,categorical,crossfield,duplicate,missing,numerical,rows
+LIME,raw only,Random Forest,,0.0,0.67,,0.25,0.02,136
+LIME,raw only,XGBoost,0.0,1.0,0.0,,0.42,0.0,608
+LIME,with checks,Random Forest,1.0,0.0,0.0,0.0,0.0,1.0,1520
+LIME,with checks,XGBoost,1.0,0.0,0.0,0.0,0.0,1.0,1529
+Occlusion,raw only,Isolation Forest,0.0,0.38,0.23,0.0,0.14,0.0,83
+Occlusion,raw only,LOF,0.0,0.35,0.87,0.0,0.17,0.85,306
+Occlusion,raw only,One-Class SVM,0.0,0.64,0.0,0.0,0.45,0.83,199
+Occlusion,raw only,Random Forest,,0.0,1.0,,1.0,1.0,136
+Occlusion,raw only,XGBoost,0.0,0.95,0.83,,0.81,0.94,608
+Occlusion,with checks,Isolation Forest,0.04,0.46,0.69,0.64,0.28,0.49,256
+Occlusion,with checks,LOF,0.0,0.97,0.06,0.15,0.93,0.84,320
+Occlusion,with checks,One-Class SVM,0.0,1.0,1.0,1.0,1.0,0.92,1055
+Occlusion,with checks,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1520
+Occlusion,with checks,XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,1529
+SHAP,raw only,Isolation Forest,0.0,0.5,0.15,0.0,0.71,0.0,83
+SHAP,raw only,Random Forest,,0.0,1.0,,1.0,1.0,136
+SHAP,raw only,XGBoost,0.0,0.9,0.57,,0.86,0.96,608
+SHAP,with checks,Isolation Forest,0.0,0.58,0.5,0.23,0.72,0.2,256
+SHAP,with checks,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1520
+SHAP,with checks,XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,1529

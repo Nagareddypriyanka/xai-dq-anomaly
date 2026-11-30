@@ -149,7 +149,7 @@ def grouped_permutation_importance(score_fn, X, y, n_repeats=3, seed=42):
 
 
 def false_alarm_by_group(flags, issue, attrs, cols=('city', 'state', 'device_type', 'category')):
-    """Ethics check: false-alarm rate (share of CLEAN rows flagged) for each value of each attribute."""
+    """Group-disparity audit: false-alarm rate (share of CLEAN rows flagged) for each value of each attribute."""
     clean = issue.values == 'none'
     rows = []
     for c in cols:
@@ -157,3 +157,91 @@ def false_alarm_by_group(flags, issue, attrs, cols=('city', 'state', 'device_typ
         for value, rate in s.mean().items():
             rows.append({'attribute': c, 'value': value, 'false_alarm_rate': rate, 'clean_rows': int(s.size()[value])})
     return pd.DataFrame(rows)
+
+
+# =====================================================================================================
+# Added: SHAP for Isolation Forest, occlusion for any model, rules-only baseline, remediation mapping
+# =====================================================================================================
+
+def shap_explain_iforest(pipe, X_rows):
+    """TreeSHAP values for a fitted imputer -> Isolation Forest pipeline (rows x features).
+    They explain the forest's output (path-length based normality score); only their size is used here."""
+    import shap
+    vals = np.asarray(shap.TreeExplainer(pipe[-1])(pipe[:-1].transform(X_rows)).values)
+    return vals[:, :, 1] if vals.ndim == 3 else vals
+
+
+def baseline_row(X_train):
+    """A 'normal' reference row: training median for numeric and flag columns; for each one-hot group,
+    its most frequent category (so occluding a group means 'replace with the usual value')."""
+    base = X_train.median()
+    groups = pd.Series(X_train.columns, index=X_train.columns).groupby(parent_of).groups
+    for parent, cols in groups.items():
+        cols = list(cols)
+        if any(parent_of(c) != c for c in cols):              # a one-hot group
+            base[cols] = 0
+            base[X_train[cols].mean().idxmax()] = 1
+    return base
+
+
+def occlusion_explain(score_fn, X_rows, base):
+    """Model-agnostic local explanation: for each row and each parent column group, replace the group with the
+    baseline value and record the drop in anomaly score (higher = that group made the row look anomalous).
+    score_fn(X) must return anomaly scores (higher = more anomalous). Returns rows x parent groups."""
+    groups = {p: list(c) for p, c in pd.Series(X_rows.columns, index=X_rows.columns).groupby(parent_of).groups.items()}
+    s0 = np.asarray(score_fn(X_rows))
+    blocks = []
+    for cols in groups.values():
+        Xo = X_rows.copy()
+        Xo[cols] = np.tile(base[cols].values, (len(X_rows), 1))
+        blocks.append(Xo)
+    s = np.asarray(score_fn(pd.concat(blocks, ignore_index=True))).reshape(len(groups), len(X_rows))
+    return pd.DataFrame((s0[None, :] - s).T, columns=list(groups), index=range(len(X_rows)))
+
+
+# Rule families: the check columns that target each error type (rules-only baseline, no model)
+CHECK_FAMILIES = {
+    'missing': ['amount_missing', 'oldbalanceOrg_missing', 'newbalanceOrig_missing', 'category_missing', 'city_missing'],
+    'duplicate': ['is_repeat'],
+    'balance': ['abs_balance_diff'],
+    'numerical': ['amount_negative'],
+    'categorical': ['type_invalid', 'category_invalid', 'payment_method_invalid'],
+    'crossfield': ['city_state_mismatch', 'hour_mismatch'],
+}
+
+
+# A check fires when its value is above this threshold. abs_balance_diff uses the same 0.01 (one cent) tolerance as
+# the quality checks in prepare.py: clean rows carry tiny floating-point rounding differences.
+RULE_THRESHOLDS = {'abs_balance_diff': 0.01}
+
+
+def rules_score(X, cols=None):
+    """Rules-only detector: the number of check columns that fire for each row. No training."""
+    cols = cols or [c for fam in CHECK_FAMILIES.values() for c in fam]
+    thr = pd.Series({c: RULE_THRESHOLDS.get(c, 0) for c in cols})
+    return (X[cols].fillna(0) > thr).sum(axis=1).values
+
+
+# What a data steward would do when an explanation points to each parent column
+REMEDIATION = {
+    'abs_balance_diff': ('balance does not reconcile (old - amount != new)', 'reconcile the balances against the source ledger'),
+    'newbalanceOrig': ('closing balance looks wrong', 'reconcile the balances against the source ledger'),
+    'oldbalanceOrg': ('opening balance looks wrong', 'reconcile the balances against the source ledger'),
+    'is_repeat': ('exact repeat of an earlier transaction', 'deduplicate: keep the original, remove the copy'),
+    'amount_negative': ('negative amount', 'correct the sign of the amount at source'),
+    'amount_log': ('amount unusually large or small', 'check the amount for a decimal slip (x10 / x100)'),
+    'city_state_mismatch': ('city and state contradict each other', 'verify the address against the customer record'),
+    'hour_mismatch': ('hour does not match the timestamp', 'recompute the hour from the timestamp'),
+    'type_invalid': ('transaction type not in the valid list', 'map the value to the valid type list'),
+    'category_invalid': ('category not in the valid list', 'map the value to the valid category list'),
+    'payment_method_invalid': ('payment method not in the valid list', 'map the value to the valid payment-method list'),
+}
+for _c in ['amount', 'oldbalanceOrg', 'newbalanceOrig', 'category', 'city']:
+    REMEDIATION[f'{_c}_missing'] = (f'{_c} is blank', f'fill {_c} from the source system or flag the row as incomplete')
+
+
+def remediation_card(row_id, top_parent, model='XGBoost', score=None):
+    """One analyst-facing sentence for a flagged row, from its top explained column."""
+    reason, action = REMEDIATION.get(top_parent, (f'unusual value in {top_parent}', 'review the row manually'))
+    sc = f' (score {score:.2f})' if score is not None else ''
+    return f'Row {row_id} flagged by {model}{sc}. Main reason: {reason}. Suggested action: {action}.'

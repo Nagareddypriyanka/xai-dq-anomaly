@@ -1,0 +1,7 @@
+issue (ground truth),card
+balance,Row 74 flagged by XGBoost. Main reason: balance does not reconcile (old - amount != new). Suggested action: reconcile the balances against the source ledger.
+categorical,Row 4690 flagged by XGBoost. Main reason: transaction type not in the valid list. Suggested action: map the value to the valid type list.
+crossfield,Row 492 flagged by XGBoost. Main reason: city and state contradict each other. Suggested action: verify the address against the customer record.
+duplicate,"Row 50041 flagged by XGBoost. Main reason: exact repeat of an earlier transaction. Suggested action: deduplicate: keep the original, remove the copy."
+missing,Row 1116 flagged by XGBoost. Main reason: amount is blank. Suggested action: fill amount from the source system or flag the row as incomplete.
+numerical,Row 357 flagged by XGBoost. Main reason: balance does not reconcile (old - amount != new). Suggested action: reconcile the balances against the source ledger.

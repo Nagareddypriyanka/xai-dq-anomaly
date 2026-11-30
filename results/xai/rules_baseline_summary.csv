@@ -1,0 +1,10 @@
+,PR-AUC,PR-AUC,PR-AUC,recall (any fires),recall (any fires),recall (any fires),false alarms (any fires),false alarms (any fires),false alarms (any fires),recall on its own error type,recall on its own error type,recall on its own error type
+error_rate,0.01,0.05,0.1,0.01,0.05,0.1,0.01,0.05,0.1,0.01,0.05,0.1
+rules,,,,,,,,,,,,
+all checks,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,,,
+balance,0.34,0.366,0.399,0.333,0.333,0.333,0.0,0.0,0.0,1.0,1.0,1.0
+categorical,0.175,0.208,0.249,0.167,0.167,0.167,0.0,0.0,0.0,1.0,1.0,1.0
+crossfield,0.175,0.208,0.249,0.167,0.167,0.167,0.0,0.0,0.0,1.0,1.0,1.0
+duplicate,0.175,0.208,0.249,0.167,0.167,0.167,0.0,0.0,0.0,1.0,1.0,1.0
+missing,0.175,0.208,0.249,0.167,0.167,0.167,0.0,0.0,0.0,1.0,1.0,1.0
+numerical,0.056,0.104,0.146,0.047,0.058,0.053,0.0,0.0,0.0,0.28,0.347,0.319

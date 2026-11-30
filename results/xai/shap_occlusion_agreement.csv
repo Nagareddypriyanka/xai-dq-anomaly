@@ -1,0 +1,7 @@
+features,model,top1_agree
+raw only,Isolation Forest,0.3
+raw only,Random Forest,0.24
+raw only,XGBoost,0.29
+with checks,Isolation Forest,0.32
+with checks,Random Forest,1.0
+with checks,XGBoost,1.0

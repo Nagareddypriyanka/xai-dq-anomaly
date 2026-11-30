@@ -1,0 +1,13 @@
+model,issue,top_column
+Random Forest,balance,abs_balance_diff (100%)
+Random Forest,categorical,abs_balance_diff (100%)
+Random Forest,crossfield,abs_balance_diff (100%)
+Random Forest,duplicate,abs_balance_diff (100%)
+Random Forest,missing,abs_balance_diff (100%)
+Random Forest,numerical,abs_balance_diff (100%)
+XGBoost,balance,abs_balance_diff (100%)
+XGBoost,categorical,abs_balance_diff (100%)
+XGBoost,crossfield,abs_balance_diff (100%)
+XGBoost,duplicate,abs_balance_diff (100%)
+XGBoost,missing,abs_balance_diff (100%)
+XGBoost,numerical,abs_balance_diff (100%)
