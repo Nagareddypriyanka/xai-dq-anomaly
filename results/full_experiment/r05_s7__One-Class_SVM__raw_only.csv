@@ -1,0 +1,2 @@
+error_rate,seed,features,model,type,precision,recall,F1,PR-AUC,seconds,extra_flag_rate,recall_by_issue
+0.05,7,raw only,One-Class SVM,unsupervised,0.12012461059190031,0.11806491120636865,0.11908585546633725,0.08078204692834545,4254.55121588707,0.32246633593196317,"{""balance"":0.0481440647,""categorical"":0.0169055494,""crossfield"":0.062086701,""duplicate"":0.0433504776,""missing"":0.0282880235,""none"":0.0451226799,""numerical"":0.5095518001}"

@@ -1,0 +1,2 @@
+error_rate,seed,features,model,type,precision,recall,F1,PR-AUC,seconds,extra_flag_rate,recall_by_issue
+0.1,7,raw only,LOF,unsupervised,0.34593247493027945,0.3570334986833241,0.35139533482008317,0.3432895596387512,763.6153678894043,0.7618710134656272,"{""balance"":0.07973544,""categorical"":0.6261252985,""crossfield"":0.528568804,""duplicate"":0.0690795517,""missing"":0.391695756,""none"":0.0736432814,""numerical"":0.4469961418}"

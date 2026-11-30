@@ -1,0 +1,11 @@
+features,model,laundering flagged (mean),SD
+raw only,Isolation Forest,0.314,0.12
+raw only,LOF,0.681,0.084
+raw only,One-Class SVM,0.307,0.076
+raw only,Random Forest,0.649,0.216
+raw only,XGBoost,0.846,0.023
+with checks,Isolation Forest,0.361,0.163
+with checks,LOF,0.754,0.102
+with checks,One-Class SVM,0.195,0.042
+with checks,Random Forest,0.041,0.0
+with checks,XGBoost,0.041,0.0

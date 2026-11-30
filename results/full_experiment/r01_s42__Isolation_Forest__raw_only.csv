@@ -1,0 +1,2 @@
+error_rate,seed,features,model,type,precision,recall,F1,PR-AUC,seconds,extra_flag_rate,recall_by_issue
+0.01,42,raw only,Isolation Forest,unsupervised,0.008684863523573201,0.008575803981623277,0.008629989212513484,0.00940061411524801,6.059017181396484,0.24167257264351524,"{""balance"":0.0091911765,""categorical"":0.0,""crossfield"":0.0073529412,""duplicate"":0.0073394495,""missing"":0.0036764706,""none"":0.0098685836,""numerical"":0.0238970588}"

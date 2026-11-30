@@ -1,0 +1,11 @@
+,balance,categorical,crossfield,duplicate,missing,false-alarm rate (none),numerical
+Isolation Forest | raw only,0.05,0.02,0.05,0.05,0.03,0.05,0.1
+Isolation Forest | with checks,0.12,0.07,0.18,0.18,0.06,0.04,0.34
+LOF | raw only,0.04,0.45,0.48,0.03,0.3,0.04,0.41
+LOF | with checks,0.05,0.02,0.02,0.02,0.03,0.05,0.37
+One-Class SVM | raw only,0.05,0.02,0.06,0.05,0.03,0.05,0.5
+One-Class SVM | with checks,0.02,0.98,0.94,0.59,1.0,0.02,0.53
+Random Forest | raw only,0.0,0.39,0.26,0.0,0.32,0.01,0.89
+Random Forest | with checks,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+XGBoost | raw only,0.01,1.0,0.5,0.01,0.98,0.01,0.97
+XGBoost | with checks,1.0,1.0,1.0,1.0,1.0,0.0,1.0
