@@ -1,0 +1,17 @@
+top column,what it means,suggested action
+abs_balance_diff,balance does not reconcile (old - amount != new),reconcile the balances against the source ledger
+newbalanceOrig,closing balance looks wrong,reconcile the balances against the source ledger
+oldbalanceOrg,opening balance looks wrong,reconcile the balances against the source ledger
+is_repeat,exact repeat of an earlier transaction,"deduplicate: keep the original, remove the copy"
+amount_negative,negative amount,correct the sign of the amount at source
+amount_log,amount unusually large or small,check the amount for a decimal slip (x10 / x100)
+city_state_mismatch,city and state contradict each other,verify the address against the customer record
+hour_mismatch,hour does not match the timestamp,recompute the hour from the timestamp
+type_invalid,transaction type not in the valid list,map the value to the valid type list
+category_invalid,category not in the valid list,map the value to the valid category list
+payment_method_invalid,payment method not in the valid list,map the value to the valid payment-method list
+amount_missing,amount is blank,fill amount from the source system or flag the row as incomplete
+oldbalanceOrg_missing,oldbalanceOrg is blank,fill oldbalanceOrg from the source system or flag the row as incomplete
+newbalanceOrig_missing,newbalanceOrig is blank,fill newbalanceOrig from the source system or flag the row as incomplete
+category_missing,category is blank,fill category from the source system or flag the row as incomplete
+city_missing,city is blank,fill city from the source system or flag the row as incomplete

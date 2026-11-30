@@ -1,0 +1,23 @@
+,,,spearman,spearman,top5_jaccard,top5_jaccard,top1_same,top1_same
+,,,mean,min,mean,min,mean,min
+method,features,model,,,,,,
+LIME,raw only,Random Forest,0.96,0.88,0.73,0.43,0.93,0.0
+LIME,raw only,XGBoost,0.87,0.61,0.76,0.43,0.78,0.0
+LIME,with checks,Random Forest,0.94,0.79,0.65,0.25,1.0,1.0
+LIME,with checks,XGBoost,0.89,0.63,0.54,0.25,1.0,1.0
+Occlusion,raw only,Isolation Forest,0.8,0.57,0.78,0.25,0.56,0.0
+Occlusion,raw only,LOF,0.77,0.51,0.43,0.11,0.3,0.0
+Occlusion,raw only,One-Class SVM,0.84,0.55,0.63,0.25,0.57,0.0
+Occlusion,raw only,Random Forest,0.72,0.42,0.36,0.0,0.39,0.0
+Occlusion,raw only,XGBoost,0.71,-0.13,0.33,0.0,0.3,0.0
+Occlusion,with checks,Isolation Forest,0.86,0.53,0.65,0.43,0.46,0.0
+Occlusion,with checks,LOF,0.72,-0.02,0.48,0.11,0.72,0.0
+Occlusion,with checks,One-Class SVM,0.89,0.74,0.74,0.25,0.54,0.0
+Occlusion,with checks,Random Forest,0.65,0.13,0.68,0.11,0.65,0.0
+Occlusion,with checks,XGBoost,0.74,0.18,0.68,0.11,0.63,0.0
+SHAP,raw only,Isolation Forest,0.93,0.84,1.0,1.0,0.96,0.0
+SHAP,raw only,Random Forest,0.96,0.86,0.9,0.43,0.89,0.0
+SHAP,raw only,XGBoost,0.95,0.9,0.94,0.43,0.91,0.0
+SHAP,with checks,Isolation Forest,0.95,0.89,0.94,0.67,0.83,0.0
+SHAP,with checks,Random Forest,0.98,0.95,0.94,0.67,0.65,0.0
+SHAP,with checks,XGBoost,0.92,0.79,0.66,0.25,0.67,0.0

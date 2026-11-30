@@ -1,0 +1,231 @@
+attribute,value,false_alarm_rate,clean_rows,model
+city,Adelaide,0.15403430851919797,31071,Isolation Forest | with checks
+city,Brisbane,0.04239806717837977,46771,Isolation Forest | with checks
+city,Melbourne,0.027428220653478056,71678,Isolation Forest | with checks
+city,Other,0.010297956984791348,48262,Isolation Forest | with checks
+city,Perth,0.10534240314037588,37193,Isolation Forest | with checks
+city,Sydney,0.010564915249891017,77994,Isolation Forest | with checks
+state,NSW,0.010462869091369915,126256,Isolation Forest | with checks
+state,QLD,0.04239806717837977,46771,Isolation Forest | with checks
+state,SA,0.15403430851919797,31071,Isolation Forest | with checks
+state,VIC,0.027428220653478056,71678,Isolation Forest | with checks
+state,WA,0.10534240314037588,37193,Isolation Forest | with checks
+device_type,ATM,0.12614347616754934,31155,Isolation Forest | with checks
+device_type,Mobile,0.0176772375661235,188095,Isolation Forest | with checks
+device_type,Web,0.07169303983183772,93719,Isolation Forest | with checks
+category,Education,0.10451000884315459,12439,Isolation Forest | with checks
+category,Food,0.011325669630216887,52977,Isolation Forest | with checks
+category,Healthcare,0.04832221869376522,18894,Isolation Forest | with checks
+category,Housing,0.05841907798335024,62103,Isolation Forest | with checks
+category,Other,0.04427328401210349,69071,Isolation Forest | with checks
+category,Recreation,0.06239456248013496,40901,Isolation Forest | with checks
+category,Shell Company,0.4254658385093168,322,Isolation Forest | with checks
+category,Transport,0.020324075062445292,46841,Isolation Forest | with checks
+category,Utilities,0.08852563422142024,9421,Isolation Forest | with checks
+city,Adelaide,0.04840526535998198,31071,LOF | with checks
+city,Brisbane,0.04688802890680122,46771,LOF | with checks
+city,Melbourne,0.05777225927062697,71678,LOF | with checks
+city,Other,0.04181343500062161,48262,LOF | with checks
+city,Perth,0.03863630253004598,37193,LOF | with checks
+city,Sydney,0.04781137010539272,77994,LOF | with checks
+state,NSW,0.04551862881764035,126256,LOF | with checks
+state,QLD,0.04688802890680122,46771,LOF | with checks
+state,SA,0.04840526535998198,31071,LOF | with checks
+state,VIC,0.05777225927062697,71678,LOF | with checks
+state,WA,0.03863630253004598,37193,LOF | with checks
+device_type,ATM,0.08078960038517093,31155,LOF | with checks
+device_type,Mobile,0.04432866370716925,188095,LOF | with checks
+device_type,Web,0.044462702333571635,93719,LOF | with checks
+category,Education,0.04952166572875633,12439,LOF | with checks
+category,Food,0.047567812446910926,52977,LOF | with checks
+category,Healthcare,0.034349528950989736,18894,LOF | with checks
+category,Housing,0.05886994187076309,62103,LOF | with checks
+category,Other,0.04936948936601468,69071,LOF | with checks
+category,Recreation,0.042443950025671744,40901,LOF | with checks
+category,Shell Company,0.15838509316770186,322,LOF | with checks
+category,Transport,0.04000768557460344,46841,LOF | with checks
+category,Utilities,0.05413438063899798,9421,LOF | with checks
+city,Adelaide,0.033825753918444855,31071,One-Class SVM | with checks
+city,Brisbane,0.020653823950738705,46771,One-Class SVM | with checks
+city,Melbourne,0.013532743659142275,71678,One-Class SVM | with checks
+city,Other,0.012577182876797481,48262,One-Class SVM | with checks
+city,Perth,0.027182534347861158,37193,One-Class SVM | with checks
+city,Sydney,0.0102828422699182,77994,One-Class SVM | with checks
+state,NSW,0.011159865669750349,126256,One-Class SVM | with checks
+state,QLD,0.020653823950738705,46771,One-Class SVM | with checks
+state,SA,0.033825753918444855,31071,One-Class SVM | with checks
+state,VIC,0.013532743659142275,71678,One-Class SVM | with checks
+state,WA,0.027182534347861158,37193,One-Class SVM | with checks
+device_type,ATM,0.03854918953619002,31155,One-Class SVM | with checks
+device_type,Mobile,0.013567612110901406,188095,One-Class SVM | with checks
+device_type,Web,0.017648502438139545,93719,One-Class SVM | with checks
+category,Education,0.05965109735509285,12439,One-Class SVM | with checks
+category,Food,0.0061347377163674804,52977,One-Class SVM | with checks
+category,Healthcare,0.028950989732190114,18894,One-Class SVM | with checks
+category,Housing,0.016617554707502053,62103,One-Class SVM | with checks
+category,Other,0.007514007325795196,69071,One-Class SVM | with checks
+category,Recreation,0.015158553580597051,40901,One-Class SVM | with checks
+category,Shell Company,1.0,322,One-Class SVM | with checks
+category,Transport,0.007450737601673747,46841,One-Class SVM | with checks
+category,Utilities,0.1009446980150727,9421,One-Class SVM | with checks
+city,Adelaide,0.0,31071,Random Forest | with checks
+city,Brisbane,0.0,46771,Random Forest | with checks
+city,Melbourne,0.0,71678,Random Forest | with checks
+city,Other,0.0,48262,Random Forest | with checks
+city,Perth,0.0,37193,Random Forest | with checks
+city,Sydney,0.0,77994,Random Forest | with checks
+state,NSW,0.0,126256,Random Forest | with checks
+state,QLD,0.0,46771,Random Forest | with checks
+state,SA,0.0,31071,Random Forest | with checks
+state,VIC,0.0,71678,Random Forest | with checks
+state,WA,0.0,37193,Random Forest | with checks
+device_type,ATM,0.0,31155,Random Forest | with checks
+device_type,Mobile,0.0,188095,Random Forest | with checks
+device_type,Web,0.0,93719,Random Forest | with checks
+category,Education,0.0,12439,Random Forest | with checks
+category,Food,0.0,52977,Random Forest | with checks
+category,Healthcare,0.0,18894,Random Forest | with checks
+category,Housing,0.0,62103,Random Forest | with checks
+category,Other,0.0,69071,Random Forest | with checks
+category,Recreation,0.0,40901,Random Forest | with checks
+category,Shell Company,0.0,322,Random Forest | with checks
+category,Transport,0.0,46841,Random Forest | with checks
+category,Utilities,0.0,9421,Random Forest | with checks
+city,Adelaide,0.0,31071,XGBoost | with checks
+city,Brisbane,0.0,46771,XGBoost | with checks
+city,Melbourne,0.0,71678,XGBoost | with checks
+city,Other,0.0,48262,XGBoost | with checks
+city,Perth,0.0,37193,XGBoost | with checks
+city,Sydney,0.0,77994,XGBoost | with checks
+state,NSW,0.0,126256,XGBoost | with checks
+state,QLD,0.0,46771,XGBoost | with checks
+state,SA,0.0,31071,XGBoost | with checks
+state,VIC,0.0,71678,XGBoost | with checks
+state,WA,0.0,37193,XGBoost | with checks
+device_type,ATM,0.0,31155,XGBoost | with checks
+device_type,Mobile,0.0,188095,XGBoost | with checks
+device_type,Web,0.0,93719,XGBoost | with checks
+category,Education,0.0,12439,XGBoost | with checks
+category,Food,0.0,52977,XGBoost | with checks
+category,Healthcare,0.0,18894,XGBoost | with checks
+category,Housing,0.0,62103,XGBoost | with checks
+category,Other,0.0,69071,XGBoost | with checks
+category,Recreation,0.0,40901,XGBoost | with checks
+category,Shell Company,0.0,322,XGBoost | with checks
+category,Transport,0.0,46841,XGBoost | with checks
+category,Utilities,0.0,9421,XGBoost | with checks
+city,Adelaide,0.1939750893115767,31071,Isolation Forest | raw only
+city,Brisbane,0.07459750700220222,46771,Isolation Forest | raw only
+city,Melbourne,0.011007561594910573,71678,Isolation Forest | raw only
+city,Other,0.017280676308482866,48262,Isolation Forest | raw only
+city,Perth,0.10805796789718496,37193,Isolation Forest | raw only
+city,Sydney,0.008013436931045979,77994,Isolation Forest | raw only
+state,NSW,0.01155588645292105,126256,Isolation Forest | raw only
+state,QLD,0.07459750700220222,46771,Isolation Forest | raw only
+state,SA,0.1939750893115767,31071,Isolation Forest | raw only
+state,VIC,0.011007561594910573,71678,Isolation Forest | raw only
+state,WA,0.10805796789718496,37193,Isolation Forest | raw only
+device_type,ATM,0.2015406836783823,31155,Isolation Forest | raw only
+device_type,Mobile,0.017305085196310376,188095,Isolation Forest | raw only
+device_type,Web,0.06667804820794077,93719,Isolation Forest | raw only
+category,Education,0.040437334190851354,12439,Isolation Forest | raw only
+category,Food,0.018328708684900996,52977,Isolation Forest | raw only
+category,Healthcare,0.08727638403726051,18894,Isolation Forest | raw only
+category,Housing,0.03197913144292546,62103,Isolation Forest | raw only
+category,Other,0.06270359485167436,69071,Isolation Forest | raw only
+category,Recreation,0.11503386225275665,40901,Isolation Forest | raw only
+category,Shell Company,0.06521739130434782,322,Isolation Forest | raw only
+category,Transport,0.025341047373027902,46841,Isolation Forest | raw only
+category,Utilities,0.045642713087782616,9421,Isolation Forest | raw only
+city,Adelaide,0.04241897589392037,31071,LOF | raw only
+city,Brisbane,0.041457313292424795,46771,LOF | raw only
+city,Melbourne,0.05153603616172326,71678,LOF | raw only
+city,Other,0.03607392979984252,48262,LOF | raw only
+city,Perth,0.03280187131987202,37193,LOF | raw only
+city,Sydney,0.04252891248044721,77994,LOF | raw only
+state,NSW,0.040061462425548096,126256,LOF | raw only
+state,QLD,0.041457313292424795,46771,LOF | raw only
+state,SA,0.04241897589392037,31071,LOF | raw only
+state,VIC,0.05153603616172326,71678,LOF | raw only
+state,WA,0.03280187131987202,37193,LOF | raw only
+device_type,ATM,0.06374578719306692,31155,LOF | raw only
+device_type,Mobile,0.04028283580105797,188095,LOF | raw only
+device_type,Web,0.039116934666396354,93719,LOF | raw only
+category,Education,0.04108047270680923,12439,LOF | raw only
+category,Food,0.041791720935500314,52977,LOF | raw only
+category,Healthcare,0.028845136022017572,18894,LOF | raw only
+category,Housing,0.05321804099640919,62103,LOF | raw only
+category,Other,0.04372312547957898,69071,LOF | raw only
+category,Recreation,0.03721180411236889,40901,LOF | raw only
+category,Shell Company,0.14906832298136646,322,LOF | raw only
+category,Transport,0.034926666808992125,46841,LOF | raw only
+category,Utilities,0.045430421399002226,9421,LOF | raw only
+city,Adelaide,0.09198287792475299,31071,One-Class SVM | raw only
+city,Brisbane,0.05706527549122319,46771,One-Class SVM | raw only
+city,Melbourne,0.03674767711152655,71678,One-Class SVM | raw only
+city,Other,0.036612655919771246,48262,One-Class SVM | raw only
+city,Perth,0.07393864436856398,37193,One-Class SVM | raw only
+city,Sydney,0.026130215144754724,77994,One-Class SVM | raw only
+state,NSW,0.03013718159929033,126256,One-Class SVM | raw only
+state,QLD,0.05706527549122319,46771,One-Class SVM | raw only
+state,SA,0.09198287792475299,31071,One-Class SVM | raw only
+state,VIC,0.03674767711152655,71678,One-Class SVM | raw only
+state,WA,0.07393864436856398,37193,One-Class SVM | raw only
+device_type,ATM,0.11044776119402985,31155,One-Class SVM | raw only
+device_type,Mobile,0.03566282995294931,188095,One-Class SVM | raw only
+device_type,Web,0.04873078031135629,93719,One-Class SVM | raw only
+category,Education,0.17002974515636304,12439,One-Class SVM | raw only
+category,Food,0.01938577118372124,52977,One-Class SVM | raw only
+category,Healthcare,0.091087117603472,18894,One-Class SVM | raw only
+category,Housing,0.0371640661481732,62103,One-Class SVM | raw only
+category,Other,0.027131502367129474,69071,One-Class SVM | raw only
+category,Recreation,0.04664922618028899,40901,One-Class SVM | raw only
+category,Shell Company,1.0,322,One-Class SVM | raw only
+category,Transport,0.023547746632223907,46841,One-Class SVM | raw only
+category,Utilities,0.2481689841842692,9421,One-Class SVM | raw only
+city,Adelaide,0.0067587139132953555,31071,Random Forest | raw only
+city,Brisbane,0.0064356118107374224,46771,Random Forest | raw only
+city,Melbourne,0.005789782080973241,71678,Random Forest | raw only
+city,Other,0.005698064730015333,48262,Random Forest | raw only
+city,Perth,0.006533487484204017,37193,Random Forest | raw only
+city,Sydney,0.006359463548478088,77994,Random Forest | raw only
+state,NSW,0.006106640476492206,126256,Random Forest | raw only
+state,QLD,0.0064356118107374224,46771,Random Forest | raw only
+state,SA,0.0067587139132953555,31071,Random Forest | raw only
+state,VIC,0.005789782080973241,71678,Random Forest | raw only
+state,WA,0.006533487484204017,37193,Random Forest | raw only
+device_type,ATM,0.006419515326592842,31155,Random Forest | raw only
+device_type,Mobile,0.006103298864935272,188095,Random Forest | raw only
+device_type,Web,0.006316755407121288,93719,Random Forest | raw only
+category,Education,0.00522550044215773,12439,Random Forest | raw only
+category,Food,0.00664439284972724,52977,Random Forest | raw only
+category,Healthcare,0.005239758653540806,18894,Random Forest | raw only
+category,Housing,0.005909537381446951,62103,Random Forest | raw only
+category,Other,0.006297867411793661,69071,Random Forest | raw only
+category,Recreation,0.0063079142319258695,40901,Random Forest | raw only
+category,Shell Company,0.0,322,Random Forest | raw only
+category,Transport,0.00610576204607075,46841,Random Forest | raw only
+category,Utilities,0.008279375862434985,9421,Random Forest | raw only
+city,Adelaide,0.00907598725499662,31071,XGBoost | raw only
+city,Brisbane,0.008060550341023284,46771,XGBoost | raw only
+city,Melbourne,0.008133597477608192,71678,XGBoost | raw only
+city,Other,0.007542165679002113,48262,XGBoost | raw only
+city,Perth,0.008334901728819939,37193,XGBoost | raw only
+city,Sydney,0.007795471446521527,77994,XGBoost | raw only
+state,NSW,0.007698644024838423,126256,XGBoost | raw only
+state,QLD,0.008060550341023284,46771,XGBoost | raw only
+state,SA,0.00907598725499662,31071,XGBoost | raw only
+state,VIC,0.008133597477608192,71678,XGBoost | raw only
+state,WA,0.008334901728819939,37193,XGBoost | raw only
+device_type,ATM,0.00792810142834216,31155,XGBoost | raw only
+device_type,Mobile,0.008112921661926155,188095,XGBoost | raw only
+device_type,Web,0.008013316403290689,93719,XGBoost | raw only
+category,Education,0.01045100088431546,12439,XGBoost | raw only
+category,Food,0.00868301338316628,52977,XGBoost | raw only
+category,Healthcare,0.010161956176563989,18894,XGBoost | raw only
+category,Housing,0.0048306845079947825,62103,XGBoost | raw only
+category,Other,0.006645335958651243,69071,XGBoost | raw only
+category,Recreation,0.0075303782303611155,40901,XGBoost | raw only
+category,Shell Company,0.052795031055900624,322,XGBoost | raw only
+category,Transport,0.009927200529450696,46841,XGBoost | raw only
+category,Utilities,0.02048614796730708,9421,XGBoost | raw only

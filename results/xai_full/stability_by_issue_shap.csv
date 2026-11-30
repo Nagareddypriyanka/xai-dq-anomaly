@@ -1,0 +1,7 @@
+features,model,balance,categorical,crossfield,duplicate,missing,numerical
+raw only,Isolation Forest,1.0,1.0,1.0,1.0,1.0,1.0
+raw only,Random Forest,0.93,0.93,1.0,0.93,0.75,0.89
+raw only,XGBoost,1.0,0.93,1.0,1.0,0.72,1.0
+with checks,Isolation Forest,0.93,1.0,0.93,0.93,1.0,0.89
+with checks,Random Forest,1.0,0.85,1.0,1.0,0.78,1.0
+with checks,XGBoost,0.44,1.0,0.72,0.38,1.0,0.44

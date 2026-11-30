@@ -1,0 +1,21 @@
+method,features,model,correct top-1,correct top-3,detected share,stability top-1 same,stability top-5 Jaccard
+LIME,raw only,Random Forest,0.31,0.44,0.31,0.93,0.73
+LIME,raw only,XGBoost,0.28,0.44,0.57,0.78,0.76
+LIME,with checks,Random Forest,0.33,0.76,1.0,1.0,0.65
+LIME,with checks,XGBoost,0.33,0.76,1.0,1.0,0.54
+Occlusion,raw only,Isolation Forest,0.17,0.43,0.05,0.56,0.78
+Occlusion,raw only,LOF,0.26,0.44,0.19,0.3,0.43
+Occlusion,raw only,One-Class SVM,0.25,0.48,0.12,0.57,0.63
+Occlusion,raw only,Random Forest,0.5,0.56,0.31,0.39,0.36
+Occlusion,raw only,XGBoost,0.48,0.52,0.57,0.3,0.33
+Occlusion,with checks,Isolation Forest,0.39,0.74,0.17,0.46,0.65
+Occlusion,with checks,LOF,0.31,0.57,0.17,0.72,0.48
+Occlusion,with checks,One-Class SVM,0.78,0.82,0.69,0.54,0.74
+Occlusion,with checks,Random Forest,1.0,1.0,1.0,0.65,0.68
+Occlusion,with checks,XGBoost,1.0,1.0,1.0,0.63,0.68
+SHAP,raw only,Isolation Forest,0.26,0.5,0.05,0.96,1.0
+SHAP,raw only,Random Forest,0.53,0.63,0.31,0.89,0.9
+SHAP,raw only,XGBoost,0.5,0.61,0.57,0.91,0.94
+SHAP,with checks,Isolation Forest,0.33,0.63,0.17,0.83,0.94
+SHAP,with checks,Random Forest,1.0,1.0,1.0,0.65,0.94
+SHAP,with checks,XGBoost,1.0,1.0,1.0,0.67,0.66

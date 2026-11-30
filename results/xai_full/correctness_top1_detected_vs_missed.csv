@@ -1,0 +1,23 @@
+,,,mean,mean,size,size
+row_status,,,detected,missed,detected,missed
+method,features,model,,,,
+LIME,raw only,Random Forest,0.36,0.29,508.0,1112.0
+LIME,raw only,XGBoost,0.48,0.01,926.0,694.0
+LIME,with checks,Random Forest,0.33,,1620.0,
+LIME,with checks,XGBoost,0.33,,1620.0,
+Occlusion,raw only,Isolation Forest,0.08,0.17,87.0,1533.0
+Occlusion,raw only,LOF,0.68,0.17,304.0,1316.0
+Occlusion,raw only,One-Class SVM,0.7,0.2,188.0,1432.0
+Occlusion,raw only,Random Forest,0.92,0.3,508.0,1112.0
+Occlusion,raw only,XGBoost,0.81,0.04,926.0,694.0
+Occlusion,with checks,Isolation Forest,0.45,0.38,275.0,1345.0
+Occlusion,with checks,LOF,0.7,0.23,279.0,1341.0
+Occlusion,with checks,One-Class SVM,0.99,0.33,1123.0,497.0
+Occlusion,with checks,Random Forest,1.0,,1620.0,
+Occlusion,with checks,XGBoost,1.0,,1620.0,
+SHAP,raw only,Isolation Forest,0.11,0.27,87.0,1533.0
+SHAP,raw only,Random Forest,0.94,0.34,508.0,1112.0
+SHAP,raw only,XGBoost,0.86,0.02,926.0,694.0
+SHAP,with checks,Isolation Forest,0.29,0.33,275.0,1345.0
+SHAP,with checks,Random Forest,1.0,,1620.0,
+SHAP,with checks,XGBoost,1.0,,1620.0,

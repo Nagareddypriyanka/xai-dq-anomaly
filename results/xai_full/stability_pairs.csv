@@ -1,0 +1,1081 @@
+method,error_rate,features,model,issue,seeds,spearman,top5_jaccard,top1_same
+SHAP,0.01,raw only,Isolation Forest,balance,7-42,0.9422084623323013,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,balance,7-123,0.9112487100103198,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,balance,42-123,0.9360165118679051,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,categorical,7-42,0.9463364293085655,1.0,0.0
+SHAP,0.01,raw only,Isolation Forest,categorical,7-123,0.9195046439628484,1.0,0.0
+SHAP,0.01,raw only,Isolation Forest,categorical,42-123,0.9277605779153767,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,crossfield,7-42,0.8968008255933952,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,crossfield,7-123,0.9525283797729618,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,crossfield,42-123,0.9215686274509803,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,duplicate,7-42,0.8761609907120743,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,duplicate,7-123,0.894736842105263,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,duplicate,42-123,0.9298245614035088,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,missing,7-42,0.9566563467492261,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,missing,7-123,0.9834881320949431,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,missing,42-123,0.9256965944272446,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,numerical,7-42,0.954592363261094,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,numerical,7-123,0.9690402476780186,1.0,1.0
+SHAP,0.01,raw only,Isolation Forest,numerical,42-123,0.9484004127966976,1.0,1.0
+SHAP,0.01,raw only,Random Forest,balance,7-42,0.9711042311661506,1.0,1.0
+SHAP,0.01,raw only,Random Forest,balance,7-123,0.9607843137254902,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,balance,42-123,0.9566563467492261,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,categorical,7-42,0.9195046439628484,0.6666666666666666,0.0
+SHAP,0.01,raw only,Random Forest,categorical,7-123,0.9380804953560371,1.0,0.0
+SHAP,0.01,raw only,Random Forest,categorical,42-123,0.9422084623323013,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,crossfield,7-42,0.9690402476780186,1.0,1.0
+SHAP,0.01,raw only,Random Forest,crossfield,7-123,0.9442724458204333,1.0,0.0
+SHAP,0.01,raw only,Random Forest,crossfield,42-123,0.9607843137254902,1.0,0.0
+SHAP,0.01,raw only,Random Forest,duplicate,7-42,0.9525283797729618,1.0,1.0
+SHAP,0.01,raw only,Random Forest,duplicate,7-123,0.9731682146542827,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,duplicate,42-123,0.9484004127966976,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,missing,7-42,0.9422084623323013,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,missing,7-123,0.9525283797729618,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,missing,42-123,0.9566563467492261,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,numerical,7-42,0.9029927760577915,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,numerical,7-123,0.977296181630547,0.6666666666666666,1.0
+SHAP,0.01,raw only,Random Forest,numerical,42-123,0.9029927760577915,0.6666666666666666,1.0
+SHAP,0.01,raw only,XGBoost,balance,7-42,0.9731682146542827,1.0,1.0
+SHAP,0.01,raw only,XGBoost,balance,7-123,0.9463364293085655,1.0,1.0
+SHAP,0.01,raw only,XGBoost,balance,42-123,0.9360165118679051,1.0,1.0
+SHAP,0.01,raw only,XGBoost,categorical,7-42,0.9195046439628484,1.0,0.0
+SHAP,0.01,raw only,XGBoost,categorical,7-123,0.9566563467492261,1.0,0.0
+SHAP,0.01,raw only,XGBoost,categorical,42-123,0.9525283797729618,1.0,1.0
+SHAP,0.01,raw only,XGBoost,crossfield,7-42,0.9380804953560371,1.0,1.0
+SHAP,0.01,raw only,XGBoost,crossfield,7-123,0.9752321981424149,1.0,1.0
+SHAP,0.01,raw only,XGBoost,crossfield,42-123,0.9401444788441692,1.0,1.0
+SHAP,0.01,raw only,XGBoost,duplicate,7-42,0.9607843137254902,1.0,1.0
+SHAP,0.01,raw only,XGBoost,duplicate,7-123,0.9793601651186791,1.0,1.0
+SHAP,0.01,raw only,XGBoost,duplicate,42-123,0.9277605779153767,1.0,1.0
+SHAP,0.01,raw only,XGBoost,missing,7-42,0.9380804953560371,0.6666666666666666,1.0
+SHAP,0.01,raw only,XGBoost,missing,7-123,0.9277605779153767,0.6666666666666666,1.0
+SHAP,0.01,raw only,XGBoost,missing,42-123,0.9009287925696594,0.6666666666666666,1.0
+SHAP,0.01,raw only,XGBoost,numerical,7-42,0.9525283797729618,1.0,1.0
+SHAP,0.01,raw only,XGBoost,numerical,7-123,0.9504643962848297,1.0,1.0
+SHAP,0.01,raw only,XGBoost,numerical,42-123,0.954592363261094,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,balance,7-42,0.9671044277939773,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,balance,7-123,0.9508064516129032,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,balance,42-123,0.9412719222101649,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,categorical,7-42,0.9301720174671205,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,categorical,7-123,0.9233870967741935,1.0,0.0
+SHAP,0.01,with checks,Isolation Forest,categorical,42-123,0.9025231638344463,1.0,0.0
+SHAP,0.01,with checks,Isolation Forest,crossfield,7-42,0.9610499342977712,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,crossfield,7-123,0.9403225806451614,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,crossfield,42-123,0.9218975430223055,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,duplicate,7-42,0.9570136053003007,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,duplicate,7-123,0.960483870967742,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,duplicate,42-123,0.9547936243516916,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,missing,7-42,0.9200811949734439,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,missing,7-123,0.9625000000000001,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,missing,42-123,0.8887996452430461,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,numerical,7-42,0.953784542102324,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,numerical,7-123,0.9580645161290324,1.0,1.0
+SHAP,0.01,with checks,Isolation Forest,numerical,42-123,0.9463173334570034,1.0,1.0
+SHAP,0.01,with checks,Random Forest,balance,7-42,0.9782258064516128,1.0,1.0
+SHAP,0.01,with checks,Random Forest,balance,7-123,0.9653225806451613,1.0,1.0
+SHAP,0.01,with checks,Random Forest,balance,42-123,0.9701612903225809,1.0,1.0
+SHAP,0.01,with checks,Random Forest,categorical,7-42,0.9620967741935484,0.6666666666666666,0.0
+SHAP,0.01,with checks,Random Forest,categorical,7-123,0.9596774193548389,0.6666666666666666,0.0
+SHAP,0.01,with checks,Random Forest,categorical,42-123,0.9786290322580646,1.0,1.0
+SHAP,0.01,with checks,Random Forest,crossfield,7-42,0.9842741935483872,1.0,1.0
+SHAP,0.01,with checks,Random Forest,crossfield,7-123,0.9782258064516128,1.0,1.0
+SHAP,0.01,with checks,Random Forest,crossfield,42-123,0.9903225806451613,1.0,1.0
+SHAP,0.01,with checks,Random Forest,duplicate,7-42,0.9875,1.0,1.0
+SHAP,0.01,with checks,Random Forest,duplicate,7-123,0.9721774193548387,1.0,1.0
+SHAP,0.01,with checks,Random Forest,duplicate,42-123,0.9729838709677421,1.0,1.0
+SHAP,0.01,with checks,Random Forest,missing,7-42,0.9818548387096776,1.0,0.0
+SHAP,0.01,with checks,Random Forest,missing,7-123,0.9637096774193549,0.6666666666666666,0.0
+SHAP,0.01,with checks,Random Forest,missing,42-123,0.9524193548387099,0.6666666666666666,0.0
+SHAP,0.01,with checks,Random Forest,numerical,7-42,0.9774193548387099,1.0,1.0
+SHAP,0.01,with checks,Random Forest,numerical,7-123,0.9770161290322582,1.0,1.0
+SHAP,0.01,with checks,Random Forest,numerical,42-123,0.9633064516129033,1.0,1.0
+SHAP,0.01,with checks,XGBoost,balance,7-42,0.9455497382198953,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,balance,7-123,0.9753926701570682,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,balance,42-123,0.9261780104712044,0.25,1.0
+SHAP,0.01,with checks,XGBoost,categorical,7-42,0.9795811518324609,1.0,0.0
+SHAP,0.01,with checks,XGBoost,categorical,7-123,0.9806282722513089,1.0,0.0
+SHAP,0.01,with checks,XGBoost,categorical,42-123,0.9895287958115184,1.0,1.0
+SHAP,0.01,with checks,XGBoost,crossfield,7-42,0.9712041884816756,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,crossfield,7-123,0.9842931937172775,0.6666666666666666,1.0
+SHAP,0.01,with checks,XGBoost,crossfield,42-123,0.9738219895287958,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,duplicate,7-42,0.9492146596858639,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,duplicate,7-123,0.974869109947644,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,duplicate,42-123,0.925130890052356,0.25,1.0
+SHAP,0.01,with checks,XGBoost,missing,7-42,0.9968586387434557,1.0,1.0
+SHAP,0.01,with checks,XGBoost,missing,7-123,0.9884816753926702,1.0,0.0
+SHAP,0.01,with checks,XGBoost,missing,42-123,0.9884816753926702,1.0,0.0
+SHAP,0.01,with checks,XGBoost,numerical,7-42,0.9455497382198953,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,numerical,7-123,0.9753926701570682,0.42857142857142855,1.0
+SHAP,0.01,with checks,XGBoost,numerical,42-123,0.9261780104712044,0.25,1.0
+SHAP,0.05,raw only,Isolation Forest,balance,7-42,0.9731682146542827,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,balance,7-123,0.9133126934984519,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,balance,42-123,0.8926728586171312,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,categorical,7-42,0.9195046439628484,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,categorical,7-123,0.9133126934984519,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,categorical,42-123,0.9174406604747163,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,crossfield,7-42,0.9752321981424149,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,crossfield,7-123,0.915376676986584,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,crossfield,42-123,0.8926728586171312,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,duplicate,7-42,0.933952528379773,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,duplicate,7-123,0.8390092879256965,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,duplicate,42-123,0.8823529411764706,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,missing,7-42,0.9587203302373581,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,missing,7-123,0.9050567595459237,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,missing,42-123,0.9174406604747163,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,numerical,7-42,0.9649122807017543,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,numerical,7-123,0.9050567595459237,1.0,1.0
+SHAP,0.05,raw only,Isolation Forest,numerical,42-123,0.9215686274509803,1.0,1.0
+SHAP,0.05,raw only,Random Forest,balance,7-42,0.9876160990712075,1.0,1.0
+SHAP,0.05,raw only,Random Forest,balance,7-123,0.9690402476780186,1.0,1.0
+SHAP,0.05,raw only,Random Forest,balance,42-123,0.9793601651186791,1.0,1.0
+SHAP,0.05,raw only,Random Forest,categorical,7-42,0.9711042311661506,1.0,1.0
+SHAP,0.05,raw only,Random Forest,categorical,7-123,0.9711042311661506,1.0,1.0
+SHAP,0.05,raw only,Random Forest,categorical,42-123,0.9690402476780186,1.0,1.0
+SHAP,0.05,raw only,Random Forest,crossfield,7-42,0.9752321981424149,1.0,1.0
+SHAP,0.05,raw only,Random Forest,crossfield,7-123,0.9752321981424149,1.0,1.0
+SHAP,0.05,raw only,Random Forest,crossfield,42-123,0.9566563467492261,1.0,1.0
+SHAP,0.05,raw only,Random Forest,duplicate,7-42,0.9896800825593396,1.0,1.0
+SHAP,0.05,raw only,Random Forest,duplicate,7-123,0.9628482972136224,1.0,1.0
+SHAP,0.05,raw only,Random Forest,duplicate,42-123,0.9628482972136224,1.0,1.0
+SHAP,0.05,raw only,Random Forest,missing,7-42,0.9731682146542827,0.6666666666666666,1.0
+SHAP,0.05,raw only,Random Forest,missing,7-123,0.9587203302373581,0.6666666666666666,1.0
+SHAP,0.05,raw only,Random Forest,missing,42-123,0.9628482972136224,0.42857142857142855,1.0
+SHAP,0.05,raw only,Random Forest,numerical,7-42,0.9174406604747163,1.0,1.0
+SHAP,0.05,raw only,Random Forest,numerical,7-123,0.9195046439628484,1.0,1.0
+SHAP,0.05,raw only,Random Forest,numerical,42-123,0.8596491228070176,1.0,1.0
+SHAP,0.05,raw only,XGBoost,balance,7-42,0.9711042311661506,1.0,1.0
+SHAP,0.05,raw only,XGBoost,balance,7-123,0.9649122807017543,1.0,1.0
+SHAP,0.05,raw only,XGBoost,balance,42-123,0.9525283797729618,1.0,1.0
+SHAP,0.05,raw only,XGBoost,categorical,7-42,0.9834881320949431,0.6666666666666666,1.0
+SHAP,0.05,raw only,XGBoost,categorical,7-123,0.977296181630547,1.0,1.0
+SHAP,0.05,raw only,XGBoost,categorical,42-123,0.9607843137254902,0.6666666666666666,1.0
+SHAP,0.05,raw only,XGBoost,crossfield,7-42,0.9669762641898865,1.0,1.0
+SHAP,0.05,raw only,XGBoost,crossfield,7-123,0.9752321981424149,1.0,1.0
+SHAP,0.05,raw only,XGBoost,crossfield,42-123,0.9649122807017543,1.0,1.0
+SHAP,0.05,raw only,XGBoost,duplicate,7-42,0.9277605779153767,1.0,1.0
+SHAP,0.05,raw only,XGBoost,duplicate,7-123,0.9009287925696594,1.0,1.0
+SHAP,0.05,raw only,XGBoost,duplicate,42-123,0.9711042311661506,1.0,1.0
+SHAP,0.05,raw only,XGBoost,missing,7-42,0.9628482972136224,0.6666666666666666,1.0
+SHAP,0.05,raw only,XGBoost,missing,7-123,0.9091847265221877,0.42857142857142855,1.0
+SHAP,0.05,raw only,XGBoost,missing,42-123,0.9215686274509803,0.42857142857142855,1.0
+SHAP,0.05,raw only,XGBoost,numerical,7-42,0.9711042311661506,1.0,1.0
+SHAP,0.05,raw only,XGBoost,numerical,7-123,0.9752321981424149,1.0,1.0
+SHAP,0.05,raw only,XGBoost,numerical,42-123,0.9855521155830752,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,balance,7-42,0.967741935483871,0.6666666666666666,1.0
+SHAP,0.05,with checks,Isolation Forest,balance,7-123,0.9560483870967743,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,balance,42-123,0.9620967741935484,0.6666666666666666,1.0
+SHAP,0.05,with checks,Isolation Forest,categorical,7-42,0.9653225806451613,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,categorical,7-123,0.9645161290322581,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,categorical,42-123,0.9637096774193549,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,crossfield,7-42,0.9645161290322581,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,crossfield,7-123,0.960483870967742,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,crossfield,42-123,0.9637096774193549,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,duplicate,7-42,0.9608870967741936,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,duplicate,7-123,0.9556451612903227,0.6666666666666666,1.0
+SHAP,0.05,with checks,Isolation Forest,duplicate,42-123,0.945967741935484,0.6666666666666666,1.0
+SHAP,0.05,with checks,Isolation Forest,missing,7-42,0.9072580645161291,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,missing,7-123,0.9721774193548387,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,missing,42-123,0.9080645161290324,1.0,1.0
+SHAP,0.05,with checks,Isolation Forest,numerical,7-42,0.9427419354838712,0.6666666666666666,1.0
+SHAP,0.05,with checks,Isolation Forest,numerical,7-123,0.9383064516129033,0.6666666666666666,1.0
+SHAP,0.05,with checks,Isolation Forest,numerical,42-123,0.9568548387096776,0.6666666666666666,1.0
+SHAP,0.05,with checks,Random Forest,balance,7-42,0.9907258064516131,1.0,1.0
+SHAP,0.05,with checks,Random Forest,balance,7-123,0.9870967741935485,1.0,1.0
+SHAP,0.05,with checks,Random Forest,balance,42-123,0.983467741935484,1.0,1.0
+SHAP,0.05,with checks,Random Forest,categorical,7-42,0.9737903225806454,1.0,1.0
+SHAP,0.05,with checks,Random Forest,categorical,7-123,0.9802419354838711,0.6666666666666666,0.0
+SHAP,0.05,with checks,Random Forest,categorical,42-123,0.9790322580645163,0.6666666666666666,0.0
+SHAP,0.05,with checks,Random Forest,crossfield,7-42,0.9830645161290323,1.0,1.0
+SHAP,0.05,with checks,Random Forest,crossfield,7-123,0.9951612903225807,1.0,0.0
+SHAP,0.05,with checks,Random Forest,crossfield,42-123,0.9866935483870969,1.0,0.0
+SHAP,0.05,with checks,Random Forest,duplicate,7-42,0.9673387096774194,1.0,1.0
+SHAP,0.05,with checks,Random Forest,duplicate,7-123,0.9725806451612905,1.0,1.0
+SHAP,0.05,with checks,Random Forest,duplicate,42-123,0.9866935483870969,1.0,1.0
+SHAP,0.05,with checks,Random Forest,missing,7-42,0.9701612903225809,0.6666666666666666,0.0
+SHAP,0.05,with checks,Random Forest,missing,7-123,0.9850806451612905,1.0,0.0
+SHAP,0.05,with checks,Random Forest,missing,42-123,0.9637096774193549,0.6666666666666666,0.0
+SHAP,0.05,with checks,Random Forest,numerical,7-42,0.985483870967742,1.0,1.0
+SHAP,0.05,with checks,Random Forest,numerical,7-123,0.9875,1.0,1.0
+SHAP,0.05,with checks,Random Forest,numerical,42-123,0.9846774193548389,1.0,1.0
+SHAP,0.05,with checks,XGBoost,balance,7-42,0.8930765097376113,0.42857142857142855,1.0
+SHAP,0.05,with checks,XGBoost,balance,7-123,0.8933533004500717,0.6666666666666666,1.0
+SHAP,0.05,with checks,XGBoost,balance,42-123,0.9331753373385283,0.42857142857142855,1.0
+SHAP,0.05,with checks,XGBoost,categorical,7-42,0.9117099987634333,1.0,1.0
+SHAP,0.05,with checks,XGBoost,categorical,7-123,0.9116501291804138,1.0,0.0
+SHAP,0.05,with checks,XGBoost,categorical,42-123,0.9447474521368731,1.0,0.0
+SHAP,0.05,with checks,XGBoost,crossfield,7-42,0.9081607627585149,1.0,1.0
+SHAP,0.05,with checks,XGBoost,crossfield,7-123,0.9056930221519303,1.0,0.0
+SHAP,0.05,with checks,XGBoost,crossfield,42-123,0.9479876442804096,1.0,0.0
+SHAP,0.05,with checks,XGBoost,duplicate,7-42,0.8890836192320781,0.42857142857142855,1.0
+SHAP,0.05,with checks,XGBoost,duplicate,7-123,0.866546318821896,0.25,1.0
+SHAP,0.05,with checks,XGBoost,duplicate,42-123,0.9183630303966467,0.42857142857142855,1.0
+SHAP,0.05,with checks,XGBoost,missing,7-42,0.9099353807609739,1.0,0.0
+SHAP,0.05,with checks,XGBoost,missing,7-123,0.9056930221519303,1.0,0.0
+SHAP,0.05,with checks,XGBoost,missing,42-123,0.9465989905046084,1.0,0.0
+SHAP,0.05,with checks,XGBoost,numerical,7-42,0.8970694002431447,0.42857142857142855,1.0
+SHAP,0.05,with checks,XGBoost,numerical,7-123,0.8931405466276258,0.6666666666666666,1.0
+SHAP,0.05,with checks,XGBoost,numerical,42-123,0.9331753373385283,0.42857142857142855,1.0
+SHAP,0.1,raw only,Isolation Forest,balance,7-42,0.9050567595459237,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,balance,7-123,0.8555211558307534,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,balance,42-123,0.8513931888544891,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,categorical,7-42,0.933952528379773,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,categorical,7-123,0.9752321981424149,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,categorical,42-123,0.9607843137254902,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,crossfield,7-42,0.9401444788441692,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,crossfield,7-123,0.9422084623323013,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,crossfield,42-123,0.9029927760577915,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,duplicate,7-42,0.8968008255933952,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,duplicate,7-123,0.9422084623323013,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,duplicate,42-123,0.9174406604747163,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,missing,7-42,0.9174406604747163,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,missing,7-123,0.977296181630547,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,missing,42-123,0.9360165118679051,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,numerical,7-42,0.9050567595459237,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,numerical,7-123,0.9669762641898865,1.0,1.0
+SHAP,0.1,raw only,Isolation Forest,numerical,42-123,0.9071207430340558,1.0,1.0
+SHAP,0.1,raw only,Random Forest,balance,7-42,0.9896800825593396,1.0,1.0
+SHAP,0.1,raw only,Random Forest,balance,7-123,0.9876160990712075,1.0,1.0
+SHAP,0.1,raw only,Random Forest,balance,42-123,0.9938080495356036,1.0,1.0
+SHAP,0.1,raw only,Random Forest,categorical,7-42,0.9091847265221877,1.0,0.0
+SHAP,0.1,raw only,Random Forest,categorical,7-123,0.9215686274509803,1.0,1.0
+SHAP,0.1,raw only,Random Forest,categorical,42-123,0.9896800825593396,1.0,0.0
+SHAP,0.1,raw only,Random Forest,crossfield,7-42,0.981424148606811,1.0,1.0
+SHAP,0.1,raw only,Random Forest,crossfield,7-123,0.9855521155830752,1.0,1.0
+SHAP,0.1,raw only,Random Forest,crossfield,42-123,0.9628482972136224,1.0,1.0
+SHAP,0.1,raw only,Random Forest,duplicate,7-42,0.9834881320949431,1.0,1.0
+SHAP,0.1,raw only,Random Forest,duplicate,7-123,0.9917440660474718,1.0,1.0
+SHAP,0.1,raw only,Random Forest,duplicate,42-123,0.9876160990712075,1.0,1.0
+SHAP,0.1,raw only,Random Forest,missing,7-42,0.9876160990712075,1.0,1.0
+SHAP,0.1,raw only,Random Forest,missing,7-123,0.9793601651186791,1.0,1.0
+SHAP,0.1,raw only,Random Forest,missing,42-123,0.9834881320949431,1.0,1.0
+SHAP,0.1,raw only,Random Forest,numerical,7-42,0.9050567595459237,1.0,1.0
+SHAP,0.1,raw only,Random Forest,numerical,7-123,0.9628482972136224,1.0,1.0
+SHAP,0.1,raw only,Random Forest,numerical,42-123,0.8823529411764706,1.0,1.0
+SHAP,0.1,raw only,XGBoost,balance,7-42,0.981424148606811,1.0,1.0
+SHAP,0.1,raw only,XGBoost,balance,7-123,0.9587203302373581,1.0,1.0
+SHAP,0.1,raw only,XGBoost,balance,42-123,0.9380804953560371,1.0,1.0
+SHAP,0.1,raw only,XGBoost,categorical,7-42,0.9215686274509803,1.0,0.0
+SHAP,0.1,raw only,XGBoost,categorical,7-123,0.9711042311661506,1.0,0.0
+SHAP,0.1,raw only,XGBoost,categorical,42-123,0.9112487100103198,1.0,0.0
+SHAP,0.1,raw only,XGBoost,crossfield,7-42,0.9690402476780186,1.0,1.0
+SHAP,0.1,raw only,XGBoost,crossfield,7-123,0.977296181630547,1.0,1.0
+SHAP,0.1,raw only,XGBoost,crossfield,42-123,0.9463364293085655,1.0,1.0
+SHAP,0.1,raw only,XGBoost,duplicate,7-42,0.9669762641898865,1.0,1.0
+SHAP,0.1,raw only,XGBoost,duplicate,7-123,0.9855521155830752,1.0,1.0
+SHAP,0.1,raw only,XGBoost,duplicate,42-123,0.9669762641898865,1.0,1.0
+SHAP,0.1,raw only,XGBoost,missing,7-42,0.9484004127966976,1.0,1.0
+SHAP,0.1,raw only,XGBoost,missing,7-123,0.9525283797729618,1.0,1.0
+SHAP,0.1,raw only,XGBoost,missing,42-123,0.9669762641898865,1.0,1.0
+SHAP,0.1,raw only,XGBoost,numerical,7-42,0.9690402476780186,1.0,1.0
+SHAP,0.1,raw only,XGBoost,numerical,7-123,0.9649122807017543,1.0,1.0
+SHAP,0.1,raw only,XGBoost,numerical,42-123,0.954592363261094,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,balance,7-42,0.9754032258064516,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,balance,7-123,0.975,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,balance,42-123,0.9576612903225807,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,categorical,7-42,0.9713709677419355,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,categorical,7-123,0.9741935483870968,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,categorical,42-123,0.9709677419354839,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,crossfield,7-42,0.9620967741935484,0.6666666666666666,0.0
+SHAP,0.1,with checks,Isolation Forest,crossfield,7-123,0.9830645161290323,0.6666666666666666,1.0
+SHAP,0.1,with checks,Isolation Forest,crossfield,42-123,0.9733870967741938,1.0,0.0
+SHAP,0.1,with checks,Isolation Forest,duplicate,7-42,0.9536290322580645,1.0,0.0
+SHAP,0.1,with checks,Isolation Forest,duplicate,7-123,0.9616935483870969,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,duplicate,42-123,0.9673387096774194,1.0,0.0
+SHAP,0.1,with checks,Isolation Forest,missing,7-42,0.9266129032258064,1.0,0.0
+SHAP,0.1,with checks,Isolation Forest,missing,7-123,0.9169354838709678,1.0,0.0
+SHAP,0.1,with checks,Isolation Forest,missing,42-123,0.9754032258064516,1.0,0.0
+SHAP,0.1,with checks,Isolation Forest,numerical,7-42,0.9641129032258066,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,numerical,7-123,0.9758064516129034,1.0,1.0
+SHAP,0.1,with checks,Isolation Forest,numerical,42-123,0.9721774193548387,1.0,1.0
+SHAP,0.1,with checks,Random Forest,balance,7-42,0.9879032258064517,1.0,1.0
+SHAP,0.1,with checks,Random Forest,balance,7-123,0.9923387096774194,1.0,1.0
+SHAP,0.1,with checks,Random Forest,balance,42-123,0.992741935483871,1.0,1.0
+SHAP,0.1,with checks,Random Forest,categorical,7-42,0.9693548387096774,1.0,0.0
+SHAP,0.1,with checks,Random Forest,categorical,7-123,0.9850806451612905,1.0,0.0
+SHAP,0.1,with checks,Random Forest,categorical,42-123,0.9850806451612905,1.0,1.0
+SHAP,0.1,with checks,Random Forest,crossfield,7-42,0.9883064516129033,1.0,0.0
+SHAP,0.1,with checks,Random Forest,crossfield,7-123,0.9802419354838711,1.0,1.0
+SHAP,0.1,with checks,Random Forest,crossfield,42-123,0.9862903225806453,1.0,0.0
+SHAP,0.1,with checks,Random Forest,duplicate,7-42,0.9879032258064517,1.0,1.0
+SHAP,0.1,with checks,Random Forest,duplicate,7-123,0.9895161290322582,1.0,1.0
+SHAP,0.1,with checks,Random Forest,duplicate,42-123,0.992741935483871,1.0,1.0
+SHAP,0.1,with checks,Random Forest,missing,7-42,0.9842741935483872,0.6666666666666666,0.0
+SHAP,0.1,with checks,Random Forest,missing,7-123,0.9641129032258066,0.6666666666666666,0.0
+SHAP,0.1,with checks,Random Forest,missing,42-123,0.9733870967741938,1.0,0.0
+SHAP,0.1,with checks,Random Forest,numerical,7-42,0.9935483870967743,1.0,1.0
+SHAP,0.1,with checks,Random Forest,numerical,7-123,0.992741935483871,1.0,1.0
+SHAP,0.1,with checks,Random Forest,numerical,42-123,0.9887096774193549,1.0,1.0
+SHAP,0.1,with checks,XGBoost,balance,7-42,0.8333799571772641,0.42857142857142855,1.0
+SHAP,0.1,with checks,XGBoost,balance,7-123,0.8193924624008811,0.42857142857142855,1.0
+SHAP,0.1,with checks,XGBoost,balance,42-123,0.9363590948032152,0.42857142857142855,1.0
+SHAP,0.1,with checks,XGBoost,categorical,7-42,0.8417178240011459,1.0,0.0
+SHAP,0.1,with checks,XGBoost,categorical,7-123,0.8767580717348059,1.0,0.0
+SHAP,0.1,with checks,XGBoost,categorical,42-123,0.9504791156210147,1.0,1.0
+SHAP,0.1,with checks,XGBoost,crossfield,7-42,0.823415189509698,0.6666666666666666,0.0
+SHAP,0.1,with checks,XGBoost,crossfield,7-123,0.8458376014555274,0.6666666666666666,1.0
+SHAP,0.1,with checks,XGBoost,crossfield,42-123,0.9270802239800898,0.6666666666666666,0.0
+SHAP,0.1,with checks,XGBoost,duplicate,7-42,0.7933175239015392,0.6666666666666666,1.0
+SHAP,0.1,with checks,XGBoost,duplicate,7-123,0.8651628953800764,0.25,1.0
+SHAP,0.1,with checks,XGBoost,duplicate,42-123,0.9065053365027251,0.25,1.0
+SHAP,0.1,with checks,XGBoost,missing,7-42,0.8226017390878559,1.0,0.0
+SHAP,0.1,with checks,XGBoost,missing,7-123,0.8669937126992443,1.0,0.0
+SHAP,0.1,with checks,XGBoost,missing,42-123,0.9484619697899005,1.0,0.0
+SHAP,0.1,with checks,XGBoost,numerical,7-42,0.8223983764823953,0.42857142857142855,1.0
+SHAP,0.1,with checks,XGBoost,numerical,7-123,0.8263088833844042,0.42857142857142855,1.0
+SHAP,0.1,with checks,XGBoost,numerical,42-123,0.9307110864760956,0.42857142857142855,1.0
+LIME,0.01,raw only,Random Forest,balance,7-42,0.9676616915422885,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,balance,7-123,0.9875621890547261,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,balance,42-123,0.9601990049751242,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,categorical,7-42,0.9489300356347735,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,categorical,7-123,0.9682959547293608,1.0,1.0
+LIME,0.01,raw only,Random Forest,categorical,42-123,0.9034157832744407,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,crossfield,7-42,0.9676616915422885,0.42857142857142855,1.0
+LIME,0.01,raw only,Random Forest,crossfield,7-123,0.9825870646766167,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,crossfield,42-123,0.9800995024875621,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,duplicate,7-42,0.93654237333714,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,duplicate,7-123,0.9197761194029849,1.0,1.0
+LIME,0.01,raw only,Random Forest,duplicate,42-123,0.9033484664340514,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,missing,7-42,0.9900497512437809,0.6666666666666666,0.0
+LIME,0.01,raw only,Random Forest,missing,7-123,0.997512437810945,1.0,1.0
+LIME,0.01,raw only,Random Forest,missing,42-123,0.9825870646766167,0.6666666666666666,0.0
+LIME,0.01,raw only,Random Forest,numerical,7-42,0.9751243781094526,0.6666666666666666,0.0
+LIME,0.01,raw only,Random Forest,numerical,7-123,0.9900497512437809,0.6666666666666666,1.0
+LIME,0.01,raw only,Random Forest,numerical,42-123,0.9651741293532337,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,balance,7-42,0.8986064797336103,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,balance,7-123,0.8539457024316488,0.6666666666666666,1.0
+LIME,0.01,raw only,XGBoost,balance,42-123,0.938218425454206,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,categorical,7-42,0.9523037733840881,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,categorical,7-123,0.9342628358639565,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,categorical,42-123,0.882462686567164,0.42857142857142855,1.0
+LIME,0.01,raw only,XGBoost,crossfield,7-42,0.8799751243781093,0.42857142857142855,0.0
+LIME,0.01,raw only,XGBoost,crossfield,7-123,0.9394173894411371,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,crossfield,42-123,0.9419946662297272,0.6666666666666666,1.0
+LIME,0.01,raw only,XGBoost,duplicate,7-42,0.9057714958775032,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,duplicate,7-123,0.8666248794827779,0.42857142857142855,0.0
+LIME,0.01,raw only,XGBoost,duplicate,42-123,0.8763078390300715,0.6666666666666666,1.0
+LIME,0.01,raw only,XGBoost,missing,7-42,0.8690456193696013,0.42857142857142855,0.0
+LIME,0.01,raw only,XGBoost,missing,7-123,0.9316855590753664,0.6666666666666666,1.0
+LIME,0.01,raw only,XGBoost,missing,42-123,0.9141822282882611,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,numerical,7-42,0.9501404055781851,0.6666666666666666,0.0
+LIME,0.01,raw only,XGBoost,numerical,7-123,0.9191983173323666,0.42857142857142855,1.0
+LIME,0.01,raw only,XGBoost,numerical,42-123,0.9548810501726783,0.6666666666666666,0.0
+LIME,0.01,with checks,Random Forest,balance,7-42,0.8260469828837194,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,balance,7-123,0.8180243012534694,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,balance,42-123,0.863078164027448,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,categorical,7-42,0.9078947368421052,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,categorical,7-123,0.8943666581598165,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,categorical,42-123,0.8447885843948656,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,crossfield,7-42,0.9090641660755122,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,crossfield,7-123,0.9072851755352471,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,crossfield,42-123,0.8477272727272728,0.6666666666666666,1.0
+LIME,0.01,with checks,Random Forest,duplicate,7-42,0.9384053332801788,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,duplicate,7-123,0.8379045444649046,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,duplicate,42-123,0.8005048351640212,0.25,1.0
+LIME,0.01,with checks,Random Forest,missing,7-42,0.9309332533430532,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,missing,7-123,0.9392844015080759,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,missing,42-123,0.9391786903440621,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,numerical,7-42,0.9103568320278502,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,numerical,7-123,0.8746728867576372,0.42857142857142855,1.0
+LIME,0.01,with checks,Random Forest,numerical,42-123,0.7889637345376678,0.25,1.0
+LIME,0.01,with checks,XGBoost,balance,7-42,0.6839080459770114,0.6666666666666666,1.0
+LIME,0.01,with checks,XGBoost,balance,7-123,0.6606740122083129,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,balance,42-123,0.7693720607000782,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,categorical,7-42,0.837031129013456,0.6666666666666666,1.0
+LIME,0.01,with checks,XGBoost,categorical,7-123,0.8089525194856262,0.6666666666666666,1.0
+LIME,0.01,with checks,XGBoost,categorical,42-123,0.7239536387868891,0.6666666666666666,1.0
+LIME,0.01,with checks,XGBoost,crossfield,7-42,0.7560262575016051,0.6666666666666666,1.0
+LIME,0.01,with checks,XGBoost,crossfield,7-123,0.8234523089332526,0.6666666666666666,1.0
+LIME,0.01,with checks,XGBoost,crossfield,42-123,0.6305597868063013,0.6666666666666666,1.0
+LIME,0.01,with checks,XGBoost,duplicate,7-42,0.8750882189849497,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,duplicate,7-123,0.7819336666413904,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,duplicate,42-123,0.6901593063117563,0.25,1.0
+LIME,0.01,with checks,XGBoost,missing,7-42,0.9420304514049964,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,missing,7-123,0.8704506546907897,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,missing,42-123,0.8806451612903227,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,numerical,7-42,0.8233395412956198,0.25,1.0
+LIME,0.01,with checks,XGBoost,numerical,7-123,0.8228517856441054,0.42857142857142855,1.0
+LIME,0.01,with checks,XGBoost,numerical,42-123,0.6600655353310213,0.25,1.0
+LIME,0.05,raw only,Random Forest,balance,7-42,0.9751243781094526,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,balance,7-123,0.962612880538449,1.0,1.0
+LIME,0.05,raw only,Random Forest,balance,42-123,0.9084900679780542,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,categorical,7-42,0.9342628358639565,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,categorical,7-123,0.9999999999999998,1.0,1.0
+LIME,0.05,raw only,Random Forest,categorical,42-123,0.9342628358639566,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,crossfield,7-42,0.9626865671641791,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,crossfield,7-123,0.962612880538449,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,crossfield,42-123,0.8801400233035619,0.42857142857142855,1.0
+LIME,0.05,raw only,Random Forest,duplicate,7-42,0.9502487562189054,0.42857142857142855,1.0
+LIME,0.05,raw only,Random Forest,duplicate,7-123,0.997512437810945,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,duplicate,42-123,0.9577114427860697,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,missing,7-42,0.9701492537313432,0.42857142857142855,1.0
+LIME,0.05,raw only,Random Forest,missing,7-123,0.997512437810945,1.0,1.0
+LIME,0.05,raw only,Random Forest,missing,42-123,0.9626865671641791,0.42857142857142855,1.0
+LIME,0.05,raw only,Random Forest,numerical,7-42,0.9900497512437809,1.0,1.0
+LIME,0.05,raw only,Random Forest,numerical,7-123,0.9925373134328356,0.6666666666666666,1.0
+LIME,0.05,raw only,Random Forest,numerical,42-123,0.972636815920398,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,balance,7-42,0.7204751513786518,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,balance,7-123,0.6067159169504437,1.0,1.0
+LIME,0.05,raw only,XGBoost,balance,42-123,0.8565310492505352,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,categorical,7-42,0.9033353487957603,1.0,1.0
+LIME,0.05,raw only,XGBoost,categorical,7-123,0.9771425604952977,1.0,1.0
+LIME,0.05,raw only,XGBoost,categorical,42-123,0.939325853228367,1.0,1.0
+LIME,0.05,raw only,XGBoost,crossfield,7-42,0.9228197643095882,1.0,1.0
+LIME,0.05,raw only,XGBoost,crossfield,7-123,0.9013716291438708,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,crossfield,42-123,0.8950749464668094,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,duplicate,7-42,0.7971092077087795,1.0,1.0
+LIME,0.05,raw only,XGBoost,duplicate,7-123,0.8661670235546038,1.0,1.0
+LIME,0.05,raw only,XGBoost,duplicate,42-123,0.8517130620985012,1.0,1.0
+LIME,0.05,raw only,XGBoost,missing,7-42,0.7885438972162742,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,missing,7-123,0.9382184254542059,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,missing,42-123,0.8315277018093549,1.0,1.0
+LIME,0.05,raw only,XGBoost,numerical,7-42,0.9199057714958776,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,numerical,7-123,0.9128386336866904,0.6666666666666666,1.0
+LIME,0.05,raw only,XGBoost,numerical,42-123,0.9269729093050649,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,balance,7-42,0.9425675675675674,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,balance,7-123,0.9884169884169884,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,balance,42-123,0.9444980694980695,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,categorical,7-42,0.9913127413127413,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,categorical,7-123,0.9730055399737378,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,categorical,42-123,0.9730055399737378,1.0,1.0
+LIME,0.05,with checks,Random Forest,crossfield,7-42,0.9496495327102803,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,crossfield,7-123,0.9883177570093458,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,crossfield,42-123,0.9449766355140187,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,duplicate,7-42,0.9380652597128709,0.42857142857142855,1.0
+LIME,0.05,with checks,Random Forest,duplicate,7-123,0.9730055399737381,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,duplicate,42-123,0.9545403582316936,0.42857142857142855,1.0
+LIME,0.05,with checks,Random Forest,missing,7-42,0.9588144195372085,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,missing,7-123,0.9640382722439492,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,missing,42-123,0.942084942084942,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,numerical,7-42,0.9324324324324326,0.42857142857142855,1.0
+LIME,0.05,with checks,Random Forest,numerical,7-123,0.9114579135953168,0.6666666666666666,1.0
+LIME,0.05,with checks,Random Forest,numerical,42-123,0.9639159230108746,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,balance,7-42,0.8968599049126524,0.25,1.0
+LIME,0.05,with checks,XGBoost,balance,7-123,0.9640382722439492,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,balance,42-123,0.9297245418739487,0.25,1.0
+LIME,0.05,with checks,XGBoost,categorical,7-42,0.8904205607476636,0.42857142857142855,1.0
+LIME,0.05,with checks,XGBoost,categorical,7-123,0.9057640700890206,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,categorical,42-123,0.9067318959953532,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,crossfield,7-42,0.9072727272727273,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,crossfield,7-123,0.922727272727273,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,crossfield,42-123,0.9400000000000003,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,duplicate,7-42,0.9136817890489894,0.25,1.0
+LIME,0.05,with checks,XGBoost,duplicate,7-123,0.937647213024045,1.0,1.0
+LIME,0.05,with checks,XGBoost,duplicate,42-123,0.9590909090909092,0.25,1.0
+LIME,0.05,with checks,XGBoost,missing,7-42,0.9278510415376787,0.25,1.0
+LIME,0.05,with checks,XGBoost,missing,7-123,0.9668181818181819,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,missing,42-123,0.9119262886793846,0.42857142857142855,1.0
+LIME,0.05,with checks,XGBoost,numerical,7-42,0.9160046728971962,0.42857142857142855,1.0
+LIME,0.05,with checks,XGBoost,numerical,7-123,0.9553908442363457,0.6666666666666666,1.0
+LIME,0.05,with checks,XGBoost,numerical,42-123,0.9542386603913912,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,balance,7-42,0.9929328621908128,1.0,1.0
+LIME,0.1,raw only,Random Forest,balance,7-123,0.9658752148425372,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,balance,42-123,0.9537715154084204,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,categorical,7-42,0.9707166946161842,1.0,1.0
+LIME,0.1,raw only,Random Forest,categorical,7-123,0.9925373134328356,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,categorical,42-123,0.970716694616184,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,crossfield,7-42,0.970716694616184,1.0,1.0
+LIME,0.1,raw only,Random Forest,crossfield,7-123,0.9586129951820672,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,crossfield,42-123,0.9800995024875621,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,duplicate,7-42,0.9707166946161842,1.0,1.0
+LIME,0.1,raw only,Random Forest,duplicate,7-123,0.963454474955714,1.0,1.0
+LIME,0.1,raw only,Random Forest,duplicate,42-123,0.9293286219081274,1.0,1.0
+LIME,0.1,raw only,Random Forest,missing,7-42,0.9187991751324152,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,missing,7-123,0.9875621890547261,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,missing,42-123,0.9419946662297273,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,numerical,7-42,1.0,1.0,1.0
+LIME,0.1,raw only,Random Forest,numerical,7-123,0.9925373134328356,0.6666666666666666,1.0
+LIME,0.1,raw only,Random Forest,numerical,42-123,0.9925373134328356,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,balance,7-42,0.7834809002327018,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,balance,7-123,0.8076962351497171,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,balance,42-123,0.7447016550068813,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,categorical,7-42,0.8689265536723163,1.0,1.0
+LIME,0.1,raw only,XGBoost,categorical,7-123,0.8860041162460314,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,categorical,42-123,0.8894650698251175,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,crossfield,7-42,0.8379852249995771,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,crossfield,7-123,0.7864252532541367,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,crossfield,42-123,0.8858757062146891,1.0,1.0
+LIME,0.1,raw only,XGBoost,duplicate,7-42,0.7788781337085954,1.0,1.0
+LIME,0.1,raw only,XGBoost,duplicate,7-123,0.6604558369711131,1.0,1.0
+LIME,0.1,raw only,XGBoost,duplicate,42-123,0.7641614388534899,1.0,1.0
+LIME,0.1,raw only,XGBoost,missing,7-42,0.8893496288728068,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,missing,7-123,0.8916212754344233,1.0,1.0
+LIME,0.1,raw only,XGBoost,missing,42-123,0.890470974808324,0.6666666666666666,1.0
+LIME,0.1,raw only,XGBoost,numerical,7-42,0.907909604519774,1.0,1.0
+LIME,0.1,raw only,XGBoost,numerical,7-123,0.8771737330594717,1.0,1.0
+LIME,0.1,raw only,XGBoost,numerical,42-123,0.8694744024871628,1.0,1.0
+LIME,0.1,with checks,Random Forest,balance,7-42,0.9954898521673765,1.0,1.0
+LIME,0.1,with checks,Random Forest,balance,7-123,0.9814582811325482,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,balance,42-123,0.9879729391130043,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,categorical,7-42,0.9675856263923521,1.0,1.0
+LIME,0.1,with checks,Random Forest,categorical,7-123,0.937994042943356,1.0,1.0
+LIME,0.1,with checks,Random Forest,categorical,42-123,0.9646451183515223,1.0,1.0
+LIME,0.1,with checks,Random Forest,crossfield,7-42,0.9727078372255566,1.0,1.0
+LIME,0.1,with checks,Random Forest,crossfield,7-123,0.9588778679759042,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,crossfield,42-123,0.9814582811325482,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,duplicate,7-42,0.9347281383112,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,duplicate,7-123,0.9690712239162248,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,duplicate,42-123,0.912023641082283,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,missing,7-42,0.9921465968586388,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,missing,7-123,0.9842931937172775,1.0,1.0
+LIME,0.1,with checks,Random Forest,missing,42-123,0.9821989528795813,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,numerical,7-42,0.9964921072412929,0.6666666666666666,1.0
+LIME,0.1,with checks,Random Forest,numerical,7-123,0.9854673014282134,1.0,1.0
+LIME,0.1,with checks,Random Forest,numerical,42-123,0.9839639188173389,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,balance,7-42,0.9842931937172775,0.42857142857142855,1.0
+LIME,0.1,with checks,XGBoost,balance,7-123,0.9696335078534033,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,balance,42-123,0.9769633507853404,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,categorical,7-42,0.9816753926701571,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,categorical,7-123,0.9404379089763677,0.42857142857142855,1.0
+LIME,0.1,with checks,XGBoost,categorical,42-123,0.9348034770598427,0.42857142857142855,1.0
+LIME,0.1,with checks,XGBoost,crossfield,7-42,0.9884816753926702,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,crossfield,7-123,0.9511945517260975,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,crossfield,42-123,0.9614389733925066,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,duplicate,7-42,0.9696335078534033,0.42857142857142855,1.0
+LIME,0.1,with checks,XGBoost,duplicate,7-123,0.9324646032475485,0.42857142857142855,1.0
+LIME,0.1,with checks,XGBoost,duplicate,42-123,0.9188923421760209,0.42857142857142855,1.0
+LIME,0.1,with checks,XGBoost,missing,7-42,0.9821989528795813,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,missing,7-123,0.9722513089005237,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,missing,42-123,0.97434554973822,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,numerical,7-42,0.9884816753926702,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,numerical,7-123,0.9811518324607331,0.6666666666666666,1.0
+LIME,0.1,with checks,XGBoost,numerical,42-123,0.9753926701570682,0.6666666666666666,1.0
+Occlusion,0.01,raw only,Isolation Forest,balance,7-42,0.8348813209494325,0.6666666666666666,1.0
+Occlusion,0.01,raw only,Isolation Forest,balance,7-123,0.8968008255933952,0.6666666666666666,1.0
+Occlusion,0.01,raw only,Isolation Forest,balance,42-123,0.890608875128999,1.0,1.0
+Occlusion,0.01,raw only,Isolation Forest,categorical,7-42,0.933952528379773,1.0,0.0
+Occlusion,0.01,raw only,Isolation Forest,categorical,7-123,0.7523219814241485,1.0,0.0
+Occlusion,0.01,raw only,Isolation Forest,categorical,42-123,0.696594427244582,1.0,0.0
+Occlusion,0.01,raw only,Isolation Forest,crossfield,7-42,0.7296181630546955,1.0,1.0
+Occlusion,0.01,raw only,Isolation Forest,crossfield,7-123,0.7688338493292053,1.0,1.0
+Occlusion,0.01,raw only,Isolation Forest,crossfield,42-123,0.8513931888544891,1.0,1.0
+Occlusion,0.01,raw only,Isolation Forest,duplicate,7-42,0.5686274509803922,0.6666666666666666,0.0
+Occlusion,0.01,raw only,Isolation Forest,duplicate,7-123,0.6759545923632612,0.6666666666666666,0.0
+Occlusion,0.01,raw only,Isolation Forest,duplicate,42-123,0.9112487100103198,1.0,1.0
+Occlusion,0.01,raw only,Isolation Forest,missing,7-42,0.8142414860681115,0.6666666666666666,1.0
+Occlusion,0.01,raw only,Isolation Forest,missing,7-123,0.7048503611971104,0.6666666666666666,1.0
+Occlusion,0.01,raw only,Isolation Forest,missing,42-123,0.6553147574819401,0.42857142857142855,1.0
+Occlusion,0.01,raw only,Isolation Forest,numerical,7-42,0.7688338493292053,1.0,0.0
+Occlusion,0.01,raw only,Isolation Forest,numerical,7-123,0.7647058823529412,1.0,1.0
+Occlusion,0.01,raw only,Isolation Forest,numerical,42-123,0.8431372549019607,1.0,0.0
+Occlusion,0.01,raw only,LOF,balance,7-42,0.7708978328173374,0.25,0.0
+Occlusion,0.01,raw only,LOF,balance,7-123,0.8142414860681115,0.42857142857142855,0.0
+Occlusion,0.01,raw only,LOF,balance,42-123,0.8452012383900928,0.42857142857142855,0.0
+Occlusion,0.01,raw only,LOF,categorical,7-42,0.7667698658410733,0.42857142857142855,0.0
+Occlusion,0.01,raw only,LOF,categorical,7-123,0.8844169246646028,0.6666666666666666,0.0
+Occlusion,0.01,raw only,LOF,categorical,42-123,0.7936016511867906,0.6666666666666666,1.0
+Occlusion,0.01,raw only,LOF,crossfield,7-42,0.7481940144478844,0.1111111111111111,0.0
+Occlusion,0.01,raw only,LOF,crossfield,7-123,0.9174406604747163,0.6666666666666666,0.0
+Occlusion,0.01,raw only,LOF,crossfield,42-123,0.7337461300309597,0.25,0.0
+Occlusion,0.01,raw only,LOF,duplicate,7-42,0.5954592363261093,0.25,0.0
+Occlusion,0.01,raw only,LOF,duplicate,7-123,0.5128998968008256,0.25,0.0
+Occlusion,0.01,raw only,LOF,duplicate,42-123,0.9050567595459237,0.6666666666666666,1.0
+Occlusion,0.01,raw only,LOF,missing,7-42,0.8637770897832818,0.6666666666666666,0.0
+Occlusion,0.01,raw only,LOF,missing,7-123,0.8844169246646028,0.6666666666666666,0.0
+Occlusion,0.01,raw only,LOF,missing,42-123,0.7543859649122806,0.42857142857142855,0.0
+Occlusion,0.01,raw only,LOF,numerical,7-42,0.8472652218782251,0.42857142857142855,1.0
+Occlusion,0.01,raw only,LOF,numerical,7-123,0.6553147574819401,0.1111111111111111,1.0
+Occlusion,0.01,raw only,LOF,numerical,42-123,0.8039215686274509,0.42857142857142855,1.0
+Occlusion,0.01,raw only,One-Class SVM,balance,7-42,0.9009287925696594,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,balance,7-123,0.8844169246646028,0.42857142857142855,1.0
+Occlusion,0.01,raw only,One-Class SVM,balance,42-123,0.9380804953560371,0.42857142857142855,1.0
+Occlusion,0.01,raw only,One-Class SVM,categorical,7-42,0.8926728586171312,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,categorical,7-123,0.8926728586171312,0.42857142857142855,1.0
+Occlusion,0.01,raw only,One-Class SVM,categorical,42-123,0.8328173374613003,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,crossfield,7-42,0.9029927760577915,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,crossfield,7-123,0.9256965944272446,0.6666666666666666,0.0
+Occlusion,0.01,raw only,One-Class SVM,crossfield,42-123,0.9649122807017543,1.0,0.0
+Occlusion,0.01,raw only,One-Class SVM,duplicate,7-42,0.9236326109391124,1.0,0.0
+Occlusion,0.01,raw only,One-Class SVM,duplicate,7-123,0.890608875128999,0.6666666666666666,0.0
+Occlusion,0.01,raw only,One-Class SVM,duplicate,42-123,0.894736842105263,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,missing,7-42,0.9401444788441692,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,missing,7-123,0.7812177502579979,0.42857142857142855,1.0
+Occlusion,0.01,raw only,One-Class SVM,missing,42-123,0.7213622291021672,0.25,1.0
+Occlusion,0.01,raw only,One-Class SVM,numerical,7-42,0.9318885448916409,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,numerical,7-123,0.894736842105263,0.6666666666666666,1.0
+Occlusion,0.01,raw only,One-Class SVM,numerical,42-123,0.8493292053663571,0.6666666666666666,1.0
+Occlusion,0.01,raw only,Random Forest,balance,7-42,0.7770897832817338,0.25,0.0
+Occlusion,0.01,raw only,Random Forest,balance,7-123,0.7440660474716203,0.25,1.0
+Occlusion,0.01,raw only,Random Forest,balance,42-123,0.7192982456140351,0.42857142857142855,0.0
+Occlusion,0.01,raw only,Random Forest,categorical,7-42,0.6119711042311662,0.25,1.0
+Occlusion,0.01,raw only,Random Forest,categorical,7-123,0.6697626418988648,0.42857142857142855,1.0
+Occlusion,0.01,raw only,Random Forest,categorical,42-123,0.760577915376677,0.42857142857142855,1.0
+Occlusion,0.01,raw only,Random Forest,crossfield,7-42,0.7461300309597524,0.42857142857142855,0.0
+Occlusion,0.01,raw only,Random Forest,crossfield,7-123,0.651186790505676,0.25,0.0
+Occlusion,0.01,raw only,Random Forest,crossfield,42-123,0.7254901960784313,0.42857142857142855,1.0
+Occlusion,0.01,raw only,Random Forest,duplicate,7-42,0.8183694530443757,0.42857142857142855,0.0
+Occlusion,0.01,raw only,Random Forest,duplicate,7-123,0.7853457172342622,0.25,0.0
+Occlusion,0.01,raw only,Random Forest,duplicate,42-123,0.9133126934984519,0.6666666666666666,0.0
+Occlusion,0.01,raw only,Random Forest,missing,7-42,0.5067079463364293,0.1111111111111111,0.0
+Occlusion,0.01,raw only,Random Forest,missing,7-123,0.6037151702786379,0.1111111111111111,0.0
+Occlusion,0.01,raw only,Random Forest,missing,42-123,0.42002063983488136,0.25,0.0
+Occlusion,0.01,raw only,Random Forest,numerical,7-42,0.8575851393188855,0.42857142857142855,1.0
+Occlusion,0.01,raw only,Random Forest,numerical,7-123,0.7027863777089782,0.42857142857142855,1.0
+Occlusion,0.01,raw only,Random Forest,numerical,42-123,0.5768833849329206,0.25,1.0
+Occlusion,0.01,raw only,XGBoost,balance,7-42,0.8183694530443757,0.42857142857142855,0.0
+Occlusion,0.01,raw only,XGBoost,balance,7-123,0.6883384932920537,0.42857142857142855,0.0
+Occlusion,0.01,raw only,XGBoost,balance,42-123,0.6924664602683178,0.25,0.0
+Occlusion,0.01,raw only,XGBoost,categorical,7-42,0.7378740970072238,0.42857142857142855,1.0
+Occlusion,0.01,raw only,XGBoost,categorical,7-123,0.6904024767801857,0.25,1.0
+Occlusion,0.01,raw only,XGBoost,categorical,42-123,0.7874097007223942,0.25,1.0
+Occlusion,0.01,raw only,XGBoost,crossfield,7-42,0.7585139318885449,0.25,0.0
+Occlusion,0.01,raw only,XGBoost,crossfield,7-123,0.7874097007223942,0.25,0.0
+Occlusion,0.01,raw only,XGBoost,crossfield,42-123,0.8348813209494325,0.25,0.0
+Occlusion,0.01,raw only,XGBoost,duplicate,7-42,0.890608875128999,0.42857142857142855,0.0
+Occlusion,0.01,raw only,XGBoost,duplicate,7-123,0.8204334365325078,0.42857142857142855,0.0
+Occlusion,0.01,raw only,XGBoost,duplicate,42-123,0.7275541795665634,0.1111111111111111,0.0
+Occlusion,0.01,raw only,XGBoost,missing,7-42,0.5933952528379773,0.25,0.0
+Occlusion,0.01,raw only,XGBoost,missing,7-123,0.4262125902992776,0.25,0.0
+Occlusion,0.01,raw only,XGBoost,missing,42-123,0.6862745098039216,0.25,0.0
+Occlusion,0.01,raw only,XGBoost,numerical,7-42,0.5727554179566564,0.25,1.0
+Occlusion,0.01,raw only,XGBoost,numerical,7-123,0.6449948400412797,0.25,1.0
+Occlusion,0.01,raw only,XGBoost,numerical,42-123,0.6676986584107326,0.25,1.0
+Occlusion,0.01,with checks,Isolation Forest,balance,7-42,0.8609328198545142,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Isolation Forest,balance,7-123,0.8344030808729139,0.42857142857142855,1.0
+Occlusion,0.01,with checks,Isolation Forest,balance,42-123,0.8438168592212237,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Isolation Forest,categorical,7-42,0.869620253164557,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Isolation Forest,categorical,7-123,0.8784624382005523,1.0,0.0
+Occlusion,0.01,with checks,Isolation Forest,categorical,42-123,0.9057308519937881,0.6666666666666666,0.0
+Occlusion,0.01,with checks,Isolation Forest,crossfield,7-42,0.7873417721518987,0.6666666666666666,0.0
+Occlusion,0.01,with checks,Isolation Forest,crossfield,7-123,0.9413502109704641,0.42857142857142855,0.0
+Occlusion,0.01,with checks,Isolation Forest,crossfield,42-123,0.7729957805907173,0.42857142857142855,0.0
+Occlusion,0.01,with checks,Isolation Forest,duplicate,7-42,0.8840393667094564,0.6666666666666666,0.0
+Occlusion,0.01,with checks,Isolation Forest,duplicate,7-123,0.9649122807017544,0.6666666666666666,0.0
+Occlusion,0.01,with checks,Isolation Forest,duplicate,42-123,0.9002995293110824,1.0,0.0
+Occlusion,0.01,with checks,Isolation Forest,missing,7-42,0.8845155598788254,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Isolation Forest,missing,7-123,0.7875723061564954,1.0,0.0
+Occlusion,0.01,with checks,Isolation Forest,missing,42-123,0.6457989316501528,0.6666666666666666,0.0
+Occlusion,0.01,with checks,Isolation Forest,numerical,7-42,0.7620253164556962,1.0,0.0
+Occlusion,0.01,with checks,Isolation Forest,numerical,7-123,0.9135021097046413,1.0,0.0
+Occlusion,0.01,with checks,Isolation Forest,numerical,42-123,0.8139240506329114,1.0,0.0
+Occlusion,0.01,with checks,LOF,balance,7-42,0.8027385537013264,0.25,0.0
+Occlusion,0.01,with checks,LOF,balance,7-123,0.8780487804878049,0.42857142857142855,0.0
+Occlusion,0.01,with checks,LOF,balance,42-123,0.9178433889602053,0.42857142857142855,0.0
+Occlusion,0.01,with checks,LOF,categorical,7-42,-0.003962460896767466,0.1111111111111111,0.0
+Occlusion,0.01,with checks,LOF,categorical,7-123,0.8732012513034411,1.0,1.0
+Occlusion,0.01,with checks,LOF,categorical,42-123,-0.020229405630865484,0.1111111111111111,0.0
+Occlusion,0.01,with checks,LOF,crossfield,7-42,0.8928270042194093,1.0,1.0
+Occlusion,0.01,with checks,LOF,crossfield,7-123,0.9383966244725738,1.0,0.0
+Occlusion,0.01,with checks,LOF,crossfield,42-123,0.8970464135021097,1.0,0.0
+Occlusion,0.01,with checks,LOF,duplicate,7-42,0.35729567821994,0.42857142857142855,1.0
+Occlusion,0.01,with checks,LOF,duplicate,7-123,0.5695335900727428,1.0,0.0
+Occlusion,0.01,with checks,LOF,duplicate,42-123,0.5109114249037225,0.42857142857142855,0.0
+Occlusion,0.01,with checks,LOF,missing,7-42,0.8642329778506974,0.6666666666666666,1.0
+Occlusion,0.01,with checks,LOF,missing,7-123,0.6554552912223135,0.6666666666666666,1.0
+Occlusion,0.01,with checks,LOF,missing,42-123,0.7280557834290403,0.6666666666666666,1.0
+Occlusion,0.01,with checks,LOF,numerical,7-42,0.7759493670886076,0.42857142857142855,1.0
+Occlusion,0.01,with checks,LOF,numerical,7-123,0.6113924050632912,0.25,1.0
+Occlusion,0.01,with checks,LOF,numerical,42-123,0.6552742616033755,0.25,1.0
+Occlusion,0.01,with checks,One-Class SVM,balance,7-42,0.7911852802738553,0.42857142857142855,1.0
+Occlusion,0.01,with checks,One-Class SVM,balance,7-123,0.8446726572528882,0.6666666666666666,1.0
+Occlusion,0.01,with checks,One-Class SVM,balance,42-123,0.9452289259734701,0.42857142857142855,1.0
+Occlusion,0.01,with checks,One-Class SVM,categorical,7-42,0.8611053180396245,0.6666666666666666,0.0
+Occlusion,0.01,with checks,One-Class SVM,categorical,7-123,0.9395203336809176,1.0,0.0
+Occlusion,0.01,with checks,One-Class SVM,categorical,42-123,0.8786235662148071,0.6666666666666666,1.0
+Occlusion,0.01,with checks,One-Class SVM,crossfield,7-42,0.9518987341772152,0.6666666666666666,1.0
+Occlusion,0.01,with checks,One-Class SVM,crossfield,7-123,0.958649789029536,0.6666666666666666,1.0
+Occlusion,0.01,with checks,One-Class SVM,crossfield,42-123,0.9282700421940927,0.6666666666666666,1.0
+Occlusion,0.01,with checks,One-Class SVM,duplicate,7-42,0.9216944801026957,0.42857142857142855,1.0
+Occlusion,0.01,with checks,One-Class SVM,duplicate,7-123,0.9097133076593922,0.42857142857142855,1.0
+Occlusion,0.01,with checks,One-Class SVM,duplicate,42-123,0.9306803594351731,0.42857142857142855,1.0
+Occlusion,0.01,with checks,One-Class SVM,missing,7-42,0.9077112387202626,0.6666666666666666,0.0
+Occlusion,0.01,with checks,One-Class SVM,missing,7-123,0.7481542247744053,1.0,0.0
+Occlusion,0.01,with checks,One-Class SVM,missing,42-123,0.7366694011484825,0.6666666666666666,0.0
+Occlusion,0.01,with checks,One-Class SVM,numerical,7-42,0.8932489451476793,0.6666666666666666,0.0
+Occlusion,0.01,with checks,One-Class SVM,numerical,7-123,0.9198312236286921,1.0,1.0
+Occlusion,0.01,with checks,One-Class SVM,numerical,42-123,0.8160337552742617,0.6666666666666666,0.0
+Occlusion,0.01,with checks,Random Forest,balance,7-42,0.8723654698476018,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Random Forest,balance,7-123,0.274526587641519,0.25,1.0
+Occlusion,0.01,with checks,Random Forest,balance,42-123,0.12625722234110853,0.25,1.0
+Occlusion,0.01,with checks,Random Forest,categorical,7-42,0.8786235662148071,1.0,0.0
+Occlusion,0.01,with checks,Random Forest,categorical,7-123,0.9190823774765382,0.6666666666666666,0.0
+Occlusion,0.01,with checks,Random Forest,categorical,42-123,0.9758081334723672,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Random Forest,crossfield,7-42,0.3687763713080169,0.42857142857142855,1.0
+Occlusion,0.01,with checks,Random Forest,crossfield,7-123,0.3540084388185654,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Random Forest,crossfield,42-123,0.5548523206751055,0.42857142857142855,1.0
+Occlusion,0.01,with checks,Random Forest,duplicate,7-42,0.2813737044026481,0.25,1.0
+Occlusion,0.01,with checks,Random Forest,duplicate,7-123,0.3964908549491307,0.42857142857142855,1.0
+Occlusion,0.01,with checks,Random Forest,duplicate,42-123,0.17997004065910552,0.25,1.0
+Occlusion,0.01,with checks,Random Forest,missing,7-42,0.8614501122113014,1.0,0.0
+Occlusion,0.01,with checks,Random Forest,missing,7-123,0.7898677100299337,1.0,0.0
+Occlusion,0.01,with checks,Random Forest,missing,42-123,0.7288761279737491,1.0,0.0
+Occlusion,0.01,with checks,Random Forest,numerical,7-42,0.8001688119856509,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Random Forest,numerical,7-123,0.7563832032074277,0.6666666666666666,1.0
+Occlusion,0.01,with checks,Random Forest,numerical,42-123,0.5482169234015615,0.6666666666666666,1.0
+Occlusion,0.01,with checks,XGBoost,balance,7-42,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,balance,7-123,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,balance,42-123,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,categorical,7-42,0.998468606431853,1.0,0.0
+Occlusion,0.01,with checks,XGBoost,categorical,7-123,0.9954058192955589,1.0,0.0
+Occlusion,0.01,with checks,XGBoost,categorical,42-123,0.998468606431853,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,crossfield,7-42,0.9999999999999999,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,crossfield,7-123,0.9994442900376632,1.0,0.0
+Occlusion,0.01,with checks,XGBoost,crossfield,42-123,0.9994442900376632,1.0,0.0
+Occlusion,0.01,with checks,XGBoost,duplicate,7-42,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,duplicate,7-123,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,duplicate,42-123,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,missing,7-42,0.9990171990171991,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,missing,7-123,0.9862407862407864,1.0,0.0
+Occlusion,0.01,with checks,XGBoost,missing,42-123,0.9872235872235874,1.0,0.0
+Occlusion,0.01,with checks,XGBoost,numerical,7-42,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,numerical,7-123,1.0,1.0,1.0
+Occlusion,0.01,with checks,XGBoost,numerical,42-123,1.0,1.0,1.0
+Occlusion,0.05,raw only,Isolation Forest,balance,7-42,0.8101135190918473,0.6666666666666666,1.0
+Occlusion,0.05,raw only,Isolation Forest,balance,7-123,0.87203302373581,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Isolation Forest,balance,42-123,0.8596491228070176,1.0,0.0
+Occlusion,0.05,raw only,Isolation Forest,categorical,7-42,0.762641898864809,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Isolation Forest,categorical,7-123,0.8782249742002064,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Isolation Forest,categorical,42-123,0.9029927760577915,0.6666666666666666,1.0
+Occlusion,0.05,raw only,Isolation Forest,crossfield,7-42,0.8926728586171312,1.0,1.0
+Occlusion,0.05,raw only,Isolation Forest,crossfield,7-123,0.6202270381836945,1.0,0.0
+Occlusion,0.05,raw only,Isolation Forest,crossfield,42-123,0.7688338493292053,1.0,0.0
+Occlusion,0.05,raw only,Isolation Forest,duplicate,7-42,0.7502579979360166,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Isolation Forest,duplicate,7-123,0.651186790505676,1.0,0.0
+Occlusion,0.05,raw only,Isolation Forest,duplicate,42-123,0.8121775025799793,0.6666666666666666,1.0
+Occlusion,0.05,raw only,Isolation Forest,missing,7-42,0.8658410732714137,0.6666666666666666,1.0
+Occlusion,0.05,raw only,Isolation Forest,missing,7-123,0.8452012383900928,0.42857142857142855,0.0
+Occlusion,0.05,raw only,Isolation Forest,missing,42-123,0.7440660474716203,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Isolation Forest,numerical,7-42,0.8534571723426212,1.0,0.0
+Occlusion,0.05,raw only,Isolation Forest,numerical,7-123,0.8534571723426212,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Isolation Forest,numerical,42-123,0.8864809081527348,0.6666666666666666,1.0
+Occlusion,0.05,raw only,LOF,balance,7-42,0.7688338493292053,0.42857142857142855,1.0
+Occlusion,0.05,raw only,LOF,balance,7-123,0.8142414860681115,0.42857142857142855,0.0
+Occlusion,0.05,raw only,LOF,balance,42-123,0.6264189886480908,0.25,0.0
+Occlusion,0.05,raw only,LOF,categorical,7-42,0.7936016511867906,0.42857142857142855,0.0
+Occlusion,0.05,raw only,LOF,categorical,7-123,0.890608875128999,0.42857142857142855,0.0
+Occlusion,0.05,raw only,LOF,categorical,42-123,0.7192982456140351,0.25,0.0
+Occlusion,0.05,raw only,LOF,crossfield,7-42,0.9525283797729618,0.6666666666666666,1.0
+Occlusion,0.05,raw only,LOF,crossfield,7-123,0.7192982456140351,0.42857142857142855,0.0
+Occlusion,0.05,raw only,LOF,crossfield,42-123,0.6718266253869969,0.25,0.0
+Occlusion,0.05,raw only,LOF,duplicate,7-42,0.8988648090815273,0.6666666666666666,0.0
+Occlusion,0.05,raw only,LOF,duplicate,7-123,0.7936016511867906,0.6666666666666666,0.0
+Occlusion,0.05,raw only,LOF,duplicate,42-123,0.7750257997936018,0.42857142857142855,0.0
+Occlusion,0.05,raw only,LOF,missing,7-42,0.8307533539731682,0.25,0.0
+Occlusion,0.05,raw only,LOF,missing,7-123,0.7131062951496387,0.42857142857142855,0.0
+Occlusion,0.05,raw only,LOF,missing,42-123,0.632610939112487,0.25,0.0
+Occlusion,0.05,raw only,LOF,numerical,7-42,0.6924664602683178,0.42857142857142855,1.0
+Occlusion,0.05,raw only,LOF,numerical,7-123,0.8493292053663571,0.42857142857142855,1.0
+Occlusion,0.05,raw only,LOF,numerical,42-123,0.5665634674922602,0.25,1.0
+Occlusion,0.05,raw only,One-Class SVM,balance,7-42,0.9236326109391124,0.6666666666666666,1.0
+Occlusion,0.05,raw only,One-Class SVM,balance,7-123,0.7688338493292053,0.25,0.0
+Occlusion,0.05,raw only,One-Class SVM,balance,42-123,0.7770897832817338,0.42857142857142855,0.0
+Occlusion,0.05,raw only,One-Class SVM,categorical,7-42,0.8224974200206397,1.0,0.0
+Occlusion,0.05,raw only,One-Class SVM,categorical,7-123,0.8617131062951496,0.6666666666666666,0.0
+Occlusion,0.05,raw only,One-Class SVM,categorical,42-123,0.8513931888544891,0.6666666666666666,0.0
+Occlusion,0.05,raw only,One-Class SVM,crossfield,7-42,0.9112487100103198,1.0,1.0
+Occlusion,0.05,raw only,One-Class SVM,crossfield,7-123,0.8410732714138286,0.6666666666666666,0.0
+Occlusion,0.05,raw only,One-Class SVM,crossfield,42-123,0.826625386996904,0.6666666666666666,0.0
+Occlusion,0.05,raw only,One-Class SVM,duplicate,7-42,0.8390092879256965,0.42857142857142855,0.0
+Occlusion,0.05,raw only,One-Class SVM,duplicate,7-123,0.8245614035087718,0.6666666666666666,0.0
+Occlusion,0.05,raw only,One-Class SVM,duplicate,42-123,0.8513931888544891,0.6666666666666666,1.0
+Occlusion,0.05,raw only,One-Class SVM,missing,7-42,0.8802889576883385,0.6666666666666666,1.0
+Occlusion,0.05,raw only,One-Class SVM,missing,7-123,0.9525283797729618,1.0,0.0
+Occlusion,0.05,raw only,One-Class SVM,missing,42-123,0.9009287925696594,0.6666666666666666,0.0
+Occlusion,0.05,raw only,One-Class SVM,numerical,7-42,0.8039215686274509,0.6666666666666666,1.0
+Occlusion,0.05,raw only,One-Class SVM,numerical,7-123,0.7420020639834881,0.42857142857142855,1.0
+Occlusion,0.05,raw only,One-Class SVM,numerical,42-123,0.78328173374613,0.42857142857142855,1.0
+Occlusion,0.05,raw only,Random Forest,balance,7-42,0.7461300309597524,0.1111111111111111,0.0
+Occlusion,0.05,raw only,Random Forest,balance,7-123,0.87203302373581,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Random Forest,balance,42-123,0.7647058823529412,0.25,0.0
+Occlusion,0.05,raw only,Random Forest,categorical,7-42,0.8431372549019607,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Random Forest,categorical,7-123,0.8617131062951496,0.6666666666666666,0.0
+Occlusion,0.05,raw only,Random Forest,categorical,42-123,0.9256965944272446,1.0,1.0
+Occlusion,0.05,raw only,Random Forest,crossfield,7-42,0.8513931888544891,0.25,1.0
+Occlusion,0.05,raw only,Random Forest,crossfield,7-123,0.6264189886480908,0.42857142857142855,0.0
+Occlusion,0.05,raw only,Random Forest,crossfield,42-123,0.5232198142414861,0.0,0.0
+Occlusion,0.05,raw only,Random Forest,duplicate,7-42,0.8968008255933952,0.42857142857142855,0.0
+Occlusion,0.05,raw only,Random Forest,duplicate,7-123,0.6284829721362228,0.1111111111111111,0.0
+Occlusion,0.05,raw only,Random Forest,duplicate,42-123,0.6656346749226005,0.42857142857142855,0.0
+Occlusion,0.05,raw only,Random Forest,missing,7-42,0.4840041279669762,0.1111111111111111,0.0
+Occlusion,0.05,raw only,Random Forest,missing,7-123,0.7089783281733747,0.25,0.0
+Occlusion,0.05,raw only,Random Forest,missing,42-123,0.7213622291021672,0.42857142857142855,0.0
+Occlusion,0.05,raw only,Random Forest,numerical,7-42,0.6202270381836945,0.25,1.0
+Occlusion,0.05,raw only,Random Forest,numerical,7-123,0.7977296181630547,0.42857142857142855,1.0
+Occlusion,0.05,raw only,Random Forest,numerical,42-123,0.7481940144478844,0.42857142857142855,1.0
+Occlusion,0.05,raw only,XGBoost,balance,7-42,0.890608875128999,0.6666666666666666,1.0
+Occlusion,0.05,raw only,XGBoost,balance,7-123,0.8101135190918473,0.42857142857142855,0.0
+Occlusion,0.05,raw only,XGBoost,balance,42-123,0.7667698658410733,0.42857142857142855,0.0
+Occlusion,0.05,raw only,XGBoost,categorical,7-42,0.7461300309597524,0.42857142857142855,0.0
+Occlusion,0.05,raw only,XGBoost,categorical,7-123,0.7853457172342622,0.6666666666666666,0.0
+Occlusion,0.05,raw only,XGBoost,categorical,42-123,0.8823529411764706,0.42857142857142855,1.0
+Occlusion,0.05,raw only,XGBoost,crossfield,7-42,0.587203302373581,0.25,0.0
+Occlusion,0.05,raw only,XGBoost,crossfield,7-123,0.5376676986584108,0.1111111111111111,0.0
+Occlusion,0.05,raw only,XGBoost,crossfield,42-123,0.8926728586171312,0.6666666666666666,0.0
+Occlusion,0.05,raw only,XGBoost,duplicate,7-42,0.7502579979360166,0.25,0.0
+Occlusion,0.05,raw only,XGBoost,duplicate,7-123,0.7770897832817338,0.25,0.0
+Occlusion,0.05,raw only,XGBoost,duplicate,42-123,0.7729618163054695,0.25,0.0
+Occlusion,0.05,raw only,XGBoost,missing,7-42,0.3126934984520124,0.25,0.0
+Occlusion,0.05,raw only,XGBoost,missing,7-123,-0.13106295149638802,0.0,0.0
+Occlusion,0.05,raw only,XGBoost,missing,42-123,0.5211558307533539,0.1111111111111111,0.0
+Occlusion,0.05,raw only,XGBoost,numerical,7-42,0.7729618163054695,0.25,1.0
+Occlusion,0.05,raw only,XGBoost,numerical,7-123,0.49638802889576883,0.1111111111111111,1.0
+Occlusion,0.05,raw only,XGBoost,numerical,42-123,0.653250773993808,0.25,1.0
+Occlusion,0.05,with checks,Isolation Forest,balance,7-42,0.8356867779204106,0.6666666666666666,0.0
+Occlusion,0.05,with checks,Isolation Forest,balance,7-123,0.8896020539152759,0.6666666666666666,0.0
+Occlusion,0.05,with checks,Isolation Forest,balance,42-123,0.7869062901155326,1.0,1.0
+Occlusion,0.05,with checks,Isolation Forest,categorical,7-42,0.7643378519290929,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Isolation Forest,categorical,7-123,0.9007299270072993,0.42857142857142855,0.0
+Occlusion,0.05,with checks,Isolation Forest,categorical,42-123,0.7889468196037539,0.42857142857142855,0.0
+Occlusion,0.05,with checks,Isolation Forest,crossfield,7-42,0.8818565400843883,0.6666666666666666,0.0
+Occlusion,0.05,with checks,Isolation Forest,crossfield,7-123,0.8755274261603376,0.42857142857142855,1.0
+Occlusion,0.05,with checks,Isolation Forest,crossfield,42-123,0.8911392405063292,0.6666666666666666,0.0
+Occlusion,0.05,with checks,Isolation Forest,duplicate,7-42,0.9067180145485664,0.42857142857142855,1.0
+Occlusion,0.05,with checks,Isolation Forest,duplicate,7-123,0.9127086007702181,0.42857142857142855,1.0
+Occlusion,0.05,with checks,Isolation Forest,duplicate,42-123,0.8771929824561402,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Isolation Forest,missing,7-42,0.6566858080393767,0.42857142857142855,0.0
+Occlusion,0.05,with checks,Isolation Forest,missing,7-123,0.8154224774405251,0.42857142857142855,0.0
+Occlusion,0.05,with checks,Isolation Forest,missing,42-123,0.5283018867924528,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Isolation Forest,numerical,7-42,0.9012658227848103,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Isolation Forest,numerical,7-123,0.9139240506329114,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Isolation Forest,numerical,42-123,0.8172995780590717,0.42857142857142855,1.0
+Occlusion,0.05,with checks,LOF,balance,7-42,0.8562259306803593,0.42857142857142855,1.0
+Occlusion,0.05,with checks,LOF,balance,7-123,0.8690629011553274,0.42857142857142855,0.0
+Occlusion,0.05,with checks,LOF,balance,42-123,0.8545143346170302,0.25,0.0
+Occlusion,0.05,with checks,LOF,categorical,7-42,0.7989572471324297,0.25,1.0
+Occlusion,0.05,with checks,LOF,categorical,7-123,0.894473409801877,0.25,1.0
+Occlusion,0.05,with checks,LOF,categorical,42-123,0.8498435870698645,0.42857142857142855,1.0
+Occlusion,0.05,with checks,LOF,crossfield,7-42,0.8704641350210971,0.6666666666666666,1.0
+Occlusion,0.05,with checks,LOF,crossfield,7-123,0.6286919831223629,0.42857142857142855,1.0
+Occlusion,0.05,with checks,LOF,crossfield,42-123,0.7215189873417721,0.42857142857142855,1.0
+Occlusion,0.05,with checks,LOF,duplicate,7-42,0.9041506204535729,0.6666666666666666,1.0
+Occlusion,0.05,with checks,LOF,duplicate,7-123,0.7462558836114677,0.25,1.0
+Occlusion,0.05,with checks,LOF,duplicate,42-123,0.6178861788617885,0.25,1.0
+Occlusion,0.05,with checks,LOF,missing,7-42,0.7161607875307631,0.6666666666666666,1.0
+Occlusion,0.05,with checks,LOF,missing,7-123,0.7538966365873668,0.42857142857142855,0.0
+Occlusion,0.05,with checks,LOF,missing,42-123,0.8228055783429041,0.6666666666666666,0.0
+Occlusion,0.05,with checks,LOF,numerical,7-42,0.8962025316455696,0.42857142857142855,1.0
+Occlusion,0.05,with checks,LOF,numerical,7-123,0.7362869198312236,0.6666666666666666,1.0
+Occlusion,0.05,with checks,LOF,numerical,42-123,0.7421940928270042,0.42857142857142855,1.0
+Occlusion,0.05,with checks,One-Class SVM,balance,7-42,0.9349593495934957,0.6666666666666666,1.0
+Occlusion,0.05,with checks,One-Class SVM,balance,7-123,0.8305519897304235,0.25,0.0
+Occlusion,0.05,with checks,One-Class SVM,balance,42-123,0.8789045785194693,0.42857142857142855,0.0
+Occlusion,0.05,with checks,One-Class SVM,categorical,7-42,0.92992700729927,0.6666666666666666,1.0
+Occlusion,0.05,with checks,One-Class SVM,categorical,7-123,0.9562043795620438,0.6666666666666666,0.0
+Occlusion,0.05,with checks,One-Class SVM,categorical,42-123,0.9482794577685087,1.0,0.0
+Occlusion,0.05,with checks,One-Class SVM,crossfield,7-42,0.9514578843547528,0.6666666666666666,1.0
+Occlusion,0.05,with checks,One-Class SVM,crossfield,7-123,0.8960820286515664,0.42857142857142855,0.0
+Occlusion,0.05,with checks,One-Class SVM,crossfield,42-123,0.9088607594936708,0.6666666666666666,0.0
+Occlusion,0.05,with checks,One-Class SVM,duplicate,7-42,0.9730423620025671,1.0,1.0
+Occlusion,0.05,with checks,One-Class SVM,duplicate,7-123,0.9045785194694052,0.6666666666666666,1.0
+Occlusion,0.05,with checks,One-Class SVM,duplicate,42-123,0.9024390243902437,0.6666666666666666,1.0
+Occlusion,0.05,with checks,One-Class SVM,missing,7-42,0.9122231337161608,1.0,0.0
+Occlusion,0.05,with checks,One-Class SVM,missing,7-123,0.9688269073010667,1.0,0.0
+Occlusion,0.05,with checks,One-Class SVM,missing,42-123,0.9003281378178837,1.0,0.0
+Occlusion,0.05,with checks,One-Class SVM,numerical,7-42,0.8886075949367089,1.0,1.0
+Occlusion,0.05,with checks,One-Class SVM,numerical,7-123,0.8869198312236286,1.0,1.0
+Occlusion,0.05,with checks,One-Class SVM,numerical,42-123,0.879746835443038,1.0,1.0
+Occlusion,0.05,with checks,Random Forest,balance,7-42,0.881471972614463,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Random Forest,balance,7-123,0.46640992725716723,0.25,1.0
+Occlusion,0.05,with checks,Random Forest,balance,42-123,0.2764227642276422,0.1111111111111111,1.0
+Occlusion,0.05,with checks,Random Forest,categorical,7-42,0.8622379857085979,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Random Forest,categorical,7-123,0.9136600625651721,0.6666666666666666,0.0
+Occlusion,0.05,with checks,Random Forest,categorical,42-123,0.8730837465351211,1.0,0.0
+Occlusion,0.05,with checks,Random Forest,crossfield,7-42,0.8895453156368706,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Random Forest,crossfield,7-123,0.8856298797214602,0.6666666666666666,0.0
+Occlusion,0.05,with checks,Random Forest,crossfield,42-123,0.8357421715459309,1.0,0.0
+Occlusion,0.05,with checks,Random Forest,duplicate,7-42,0.44501497646555405,0.42857142857142855,1.0
+Occlusion,0.05,with checks,Random Forest,duplicate,7-123,0.5494223363286264,0.6666666666666666,1.0
+Occlusion,0.05,with checks,Random Forest,duplicate,42-123,0.47197261446298666,0.25,1.0
+Occlusion,0.05,with checks,Random Forest,missing,7-42,0.7794871794871795,1.0,0.0
+Occlusion,0.05,with checks,Random Forest,missing,7-123,0.921341405726944,1.0,0.0
+Occlusion,0.05,with checks,Random Forest,missing,42-123,0.7131576286092131,1.0,0.0
+Occlusion,0.05,with checks,Random Forest,numerical,7-42,0.5512409071459135,1.0,1.0
+Occlusion,0.05,with checks,Random Forest,numerical,7-123,0.7290092009848402,1.0,1.0
+Occlusion,0.05,with checks,Random Forest,numerical,42-123,0.4801984244318679,1.0,1.0
+Occlusion,0.05,with checks,XGBoost,balance,7-42,0.6669504391507504,0.42857142857142855,1.0
+Occlusion,0.05,with checks,XGBoost,balance,7-123,0.6669504391507504,0.42857142857142855,1.0
+Occlusion,0.05,with checks,XGBoost,balance,42-123,1.0,1.0,1.0
+Occlusion,0.05,with checks,XGBoost,categorical,7-42,0.6170110614387389,0.6666666666666666,1.0
+Occlusion,0.05,with checks,XGBoost,categorical,7-123,0.8792647214214655,0.6666666666666666,0.0
+Occlusion,0.05,with checks,XGBoost,categorical,42-123,0.6974786937442268,0.6666666666666666,0.0
+Occlusion,0.05,with checks,XGBoost,crossfield,7-42,0.5312439474504421,0.25,1.0
+Occlusion,0.05,with checks,XGBoost,crossfield,7-123,0.7960475724323006,0.42857142857142855,0.0
+Occlusion,0.05,with checks,XGBoost,crossfield,42-123,0.5803824395232284,0.42857142857142855,0.0
+Occlusion,0.05,with checks,XGBoost,duplicate,7-42,0.41818389925856475,0.6666666666666666,1.0
+Occlusion,0.05,with checks,XGBoost,duplicate,7-123,0.1816336149343855,0.25,1.0
+Occlusion,0.05,with checks,XGBoost,duplicate,42-123,0.4438850057222983,0.25,1.0
+Occlusion,0.05,with checks,XGBoost,missing,7-42,0.7384342862010548,1.0,0.0
+Occlusion,0.05,with checks,XGBoost,missing,7-123,0.7211710749179043,1.0,0.0
+Occlusion,0.05,with checks,XGBoost,missing,42-123,0.7607677827655001,1.0,0.0
+Occlusion,0.05,with checks,XGBoost,numerical,7-42,0.7006978261768924,0.25,1.0
+Occlusion,0.05,with checks,XGBoost,numerical,7-123,0.7006978261768924,0.25,1.0
+Occlusion,0.05,with checks,XGBoost,numerical,42-123,1.0,1.0,1.0
+Occlusion,0.1,raw only,Isolation Forest,balance,7-42,0.7770897832817338,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,balance,7-123,0.7048503611971104,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,balance,42-123,0.8204334365325078,1.0,1.0
+Occlusion,0.1,raw only,Isolation Forest,categorical,7-42,0.8059855521155831,0.6666666666666666,0.0
+Occlusion,0.1,raw only,Isolation Forest,categorical,7-123,0.9174406604747163,1.0,0.0
+Occlusion,0.1,raw only,Isolation Forest,categorical,42-123,0.9029927760577915,0.6666666666666666,0.0
+Occlusion,0.1,raw only,Isolation Forest,crossfield,7-42,0.8864809081527348,0.6666666666666666,0.0
+Occlusion,0.1,raw only,Isolation Forest,crossfield,7-123,0.8968008255933952,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,crossfield,42-123,0.9091847265221877,1.0,0.0
+Occlusion,0.1,raw only,Isolation Forest,duplicate,7-42,0.869969040247678,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,duplicate,7-123,0.717234262125903,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,duplicate,42-123,0.7378740970072238,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,missing,7-42,0.869969040247678,1.0,1.0
+Occlusion,0.1,raw only,Isolation Forest,missing,7-123,0.7523219814241485,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,missing,42-123,0.8452012383900928,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,numerical,7-42,0.7213622291021672,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Isolation Forest,numerical,7-123,0.6945304437564499,0.42857142857142855,1.0
+Occlusion,0.1,raw only,Isolation Forest,numerical,42-123,0.8018575851393188,0.25,1.0
+Occlusion,0.1,raw only,LOF,balance,7-42,0.6449948400412797,0.1111111111111111,0.0
+Occlusion,0.1,raw only,LOF,balance,7-123,0.7337461300309597,0.42857142857142855,0.0
+Occlusion,0.1,raw only,LOF,balance,42-123,0.8844169246646028,0.42857142857142855,1.0
+Occlusion,0.1,raw only,LOF,categorical,7-42,0.7688338493292053,0.42857142857142855,0.0
+Occlusion,0.1,raw only,LOF,categorical,7-123,0.9112487100103198,0.6666666666666666,0.0
+Occlusion,0.1,raw only,LOF,categorical,42-123,0.8740970072239421,0.6666666666666666,0.0
+Occlusion,0.1,raw only,LOF,crossfield,7-42,0.6676986584107326,0.6666666666666666,0.0
+Occlusion,0.1,raw only,LOF,crossfield,7-123,0.8183694530443757,0.6666666666666666,0.0
+Occlusion,0.1,raw only,LOF,crossfield,42-123,0.7481940144478844,0.42857142857142855,0.0
+Occlusion,0.1,raw only,LOF,duplicate,7-42,0.7440660474716203,0.42857142857142855,0.0
+Occlusion,0.1,raw only,LOF,duplicate,7-123,0.8452012383900928,0.42857142857142855,1.0
+Occlusion,0.1,raw only,LOF,duplicate,42-123,0.6924664602683178,0.42857142857142855,0.0
+Occlusion,0.1,raw only,LOF,missing,7-42,0.8802889576883385,0.42857142857142855,0.0
+Occlusion,0.1,raw only,LOF,missing,7-123,0.7708978328173374,0.25,0.0
+Occlusion,0.1,raw only,LOF,missing,42-123,0.8864809081527348,0.42857142857142855,1.0
+Occlusion,0.1,raw only,LOF,numerical,7-42,0.587203302373581,0.25,1.0
+Occlusion,0.1,raw only,LOF,numerical,7-123,0.8782249742002064,0.6666666666666666,1.0
+Occlusion,0.1,raw only,LOF,numerical,42-123,0.6429308565531475,0.42857142857142855,1.0
+Occlusion,0.1,raw only,One-Class SVM,balance,7-42,0.8617131062951496,0.25,0.0
+Occlusion,0.1,raw only,One-Class SVM,balance,7-123,0.760577915376677,0.25,0.0
+Occlusion,0.1,raw only,One-Class SVM,balance,42-123,0.9071207430340558,1.0,1.0
+Occlusion,0.1,raw only,One-Class SVM,categorical,7-42,0.5541795665634675,0.42857142857142855,0.0
+Occlusion,0.1,raw only,One-Class SVM,categorical,7-123,0.8121775025799793,0.6666666666666666,1.0
+Occlusion,0.1,raw only,One-Class SVM,categorical,42-123,0.6140350877192982,0.6666666666666666,0.0
+Occlusion,0.1,raw only,One-Class SVM,crossfield,7-42,0.7915376676986584,0.42857142857142855,0.0
+Occlusion,0.1,raw only,One-Class SVM,crossfield,7-123,0.9401444788441692,0.6666666666666666,1.0
+Occlusion,0.1,raw only,One-Class SVM,crossfield,42-123,0.7440660474716203,0.6666666666666666,0.0
+Occlusion,0.1,raw only,One-Class SVM,duplicate,7-42,0.9050567595459237,0.6666666666666666,1.0
+Occlusion,0.1,raw only,One-Class SVM,duplicate,7-123,0.9360165118679051,1.0,0.0
+Occlusion,0.1,raw only,One-Class SVM,duplicate,42-123,0.9071207430340558,0.6666666666666666,0.0
+Occlusion,0.1,raw only,One-Class SVM,missing,7-42,0.7770897832817338,0.42857142857142855,1.0
+Occlusion,0.1,raw only,One-Class SVM,missing,7-123,0.7915376676986584,0.42857142857142855,1.0
+Occlusion,0.1,raw only,One-Class SVM,missing,42-123,0.7585139318885449,0.42857142857142855,1.0
+Occlusion,0.1,raw only,One-Class SVM,numerical,7-42,0.5789473684210527,0.6666666666666666,1.0
+Occlusion,0.1,raw only,One-Class SVM,numerical,7-123,0.9112487100103198,1.0,1.0
+Occlusion,0.1,raw only,One-Class SVM,numerical,42-123,0.7027863777089782,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Random Forest,balance,7-42,0.7915376676986584,0.42857142857142855,0.0
+Occlusion,0.1,raw only,Random Forest,balance,7-123,0.7110423116615068,0.25,0.0
+Occlusion,0.1,raw only,Random Forest,balance,42-123,0.8802889576883385,0.6666666666666666,0.0
+Occlusion,0.1,raw only,Random Forest,categorical,7-42,0.9133126934984519,0.6666666666666666,1.0
+Occlusion,0.1,raw only,Random Forest,categorical,7-123,0.7275541795665634,0.42857142857142855,1.0
+Occlusion,0.1,raw only,Random Forest,categorical,42-123,0.7729618163054695,0.42857142857142855,1.0
+Occlusion,0.1,raw only,Random Forest,crossfield,7-42,0.78328173374613,0.42857142857142855,0.0
+Occlusion,0.1,raw only,Random Forest,crossfield,7-123,0.826625386996904,0.42857142857142855,0.0
+Occlusion,0.1,raw only,Random Forest,crossfield,42-123,0.5933952528379773,0.1111111111111111,0.0
+Occlusion,0.1,raw only,Random Forest,duplicate,7-42,0.8617131062951496,0.25,1.0
+Occlusion,0.1,raw only,Random Forest,duplicate,7-123,0.8617131062951496,0.42857142857142855,0.0
+Occlusion,0.1,raw only,Random Forest,duplicate,42-123,0.890608875128999,0.42857142857142855,0.0
+Occlusion,0.1,raw only,Random Forest,missing,7-42,0.4674922600619195,0.1111111111111111,0.0
+Occlusion,0.1,raw only,Random Forest,missing,7-123,0.6057791537667698,0.25,0.0
+Occlusion,0.1,raw only,Random Forest,missing,42-123,0.6904024767801857,0.1111111111111111,1.0
+Occlusion,0.1,raw only,Random Forest,numerical,7-42,0.500515995872033,0.25,1.0
+Occlusion,0.1,raw only,Random Forest,numerical,7-123,0.6491228070175438,0.42857142857142855,1.0
+Occlusion,0.1,raw only,Random Forest,numerical,42-123,0.6346749226006192,0.1111111111111111,1.0
+Occlusion,0.1,raw only,XGBoost,balance,7-42,0.6594427244582043,0.1111111111111111,0.0
+Occlusion,0.1,raw only,XGBoost,balance,7-123,0.9133126934984519,0.6666666666666666,0.0
+Occlusion,0.1,raw only,XGBoost,balance,42-123,0.7936016511867906,0.25,0.0
+Occlusion,0.1,raw only,XGBoost,categorical,7-42,0.7089783281733747,0.42857142857142855,0.0
+Occlusion,0.1,raw only,XGBoost,categorical,7-123,0.7543859649122806,0.42857142857142855,0.0
+Occlusion,0.1,raw only,XGBoost,categorical,42-123,0.954592363261094,1.0,1.0
+Occlusion,0.1,raw only,XGBoost,crossfield,7-42,0.7977296181630547,0.25,0.0
+Occlusion,0.1,raw only,XGBoost,crossfield,7-123,0.762641898864809,0.25,0.0
+Occlusion,0.1,raw only,XGBoost,crossfield,42-123,0.9525283797729618,0.6666666666666666,1.0
+Occlusion,0.1,raw only,XGBoost,duplicate,7-42,0.6738906088751291,0.1111111111111111,0.0
+Occlusion,0.1,raw only,XGBoost,duplicate,7-123,0.7667698658410733,0.25,0.0
+Occlusion,0.1,raw only,XGBoost,duplicate,42-123,0.8596491228070176,0.25,0.0
+Occlusion,0.1,raw only,XGBoost,missing,7-42,0.4406604747162023,0.25,0.0
+Occlusion,0.1,raw only,XGBoost,missing,7-123,0.42414860681114547,0.42857142857142855,0.0
+Occlusion,0.1,raw only,XGBoost,missing,42-123,0.7275541795665634,0.42857142857142855,0.0
+Occlusion,0.1,raw only,XGBoost,numerical,7-42,0.7853457172342622,0.25,1.0
+Occlusion,0.1,raw only,XGBoost,numerical,7-123,0.87203302373581,0.42857142857142855,1.0
+Occlusion,0.1,raw only,XGBoost,numerical,42-123,0.8493292053663571,0.42857142857142855,1.0
+Occlusion,0.1,with checks,Isolation Forest,balance,7-42,0.9614890885750963,0.42857142857142855,0.0
+Occlusion,0.1,with checks,Isolation Forest,balance,7-123,0.9520753102267865,1.0,0.0
+Occlusion,0.1,with checks,Isolation Forest,balance,42-123,0.928968763371844,0.42857142857142855,0.0
+Occlusion,0.1,with checks,Isolation Forest,categorical,7-42,0.7555787278415016,0.42857142857142855,0.0
+Occlusion,0.1,with checks,Isolation Forest,categorical,7-123,0.8131386861313868,0.6666666666666666,0.0
+Occlusion,0.1,with checks,Isolation Forest,categorical,42-123,0.9023983315954117,0.6666666666666666,0.0
+Occlusion,0.1,with checks,Isolation Forest,crossfield,7-42,0.9696202531645569,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Isolation Forest,crossfield,7-123,0.9156118143459916,0.6666666666666666,0.0
+Occlusion,0.1,with checks,Isolation Forest,crossfield,42-123,0.9468354430379747,0.6666666666666666,0.0
+Occlusion,0.1,with checks,Isolation Forest,duplicate,7-42,0.865211810012837,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Isolation Forest,duplicate,7-123,0.9306803594351731,1.0,1.0
+Occlusion,0.1,with checks,Isolation Forest,duplicate,42-123,0.9208386820710313,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Isolation Forest,missing,7-42,0.758408531583265,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Isolation Forest,missing,7-123,0.8662838392124694,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Isolation Forest,missing,42-123,0.9109926168990977,0.42857142857142855,1.0
+Occlusion,0.1,with checks,Isolation Forest,numerical,7-42,0.8818565400843883,0.42857142857142855,1.0
+Occlusion,0.1,with checks,Isolation Forest,numerical,7-123,0.9261603375527426,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Isolation Forest,numerical,42-123,0.9632911392405064,0.6666666666666666,1.0
+Occlusion,0.1,with checks,LOF,balance,7-42,0.9225502781343602,0.1111111111111111,0.0
+Occlusion,0.1,with checks,LOF,balance,7-123,0.9503637141634573,0.25,0.0
+Occlusion,0.1,with checks,LOF,balance,42-123,0.9768934531450575,0.6666666666666666,1.0
+Occlusion,0.1,with checks,LOF,categorical,7-42,0.6563086548488007,0.42857142857142855,1.0
+Occlusion,0.1,with checks,LOF,categorical,7-123,0.7793534932221063,0.42857142857142855,1.0
+Occlusion,0.1,with checks,LOF,categorical,42-123,0.4531803962460897,0.42857142857142855,1.0
+Occlusion,0.1,with checks,LOF,crossfield,7-42,0.889451476793249,0.6666666666666666,1.0
+Occlusion,0.1,with checks,LOF,crossfield,7-123,0.5894514767932489,0.25,1.0
+Occlusion,0.1,with checks,LOF,crossfield,42-123,0.6852320675105485,0.25,1.0
+Occlusion,0.1,with checks,LOF,duplicate,7-42,0.8557980316645272,0.42857142857142855,1.0
+Occlusion,0.1,with checks,LOF,duplicate,7-123,0.70132648694908,0.42857142857142855,1.0
+Occlusion,0.1,with checks,LOF,duplicate,42-123,0.6097560975609756,0.6666666666666666,1.0
+Occlusion,0.1,with checks,LOF,missing,7-42,0.6439704675963906,0.25,1.0
+Occlusion,0.1,with checks,LOF,missing,7-123,0.40894175553732576,0.25,1.0
+Occlusion,0.1,with checks,LOF,missing,42-123,0.48318293683347013,0.42857142857142855,1.0
+Occlusion,0.1,with checks,LOF,numerical,7-42,0.8122362869198313,0.6666666666666666,1.0
+Occlusion,0.1,with checks,LOF,numerical,7-123,0.7046413502109704,0.42857142857142855,1.0
+Occlusion,0.1,with checks,LOF,numerical,42-123,0.7033755274261603,0.6666666666666666,1.0
+Occlusion,0.1,with checks,One-Class SVM,balance,7-42,0.9392383397518185,0.42857142857142855,0.0
+Occlusion,0.1,with checks,One-Class SVM,balance,7-123,0.8759092854086434,0.42857142857142855,0.0
+Occlusion,0.1,with checks,One-Class SVM,balance,42-123,0.9413778348309797,1.0,1.0
+Occlusion,0.1,with checks,One-Class SVM,categorical,7-42,0.8306569343065693,0.6666666666666666,0.0
+Occlusion,0.1,with checks,One-Class SVM,categorical,7-123,0.9236704900938477,1.0,0.0
+Occlusion,0.1,with checks,One-Class SVM,categorical,42-123,0.7885297184567257,0.6666666666666666,1.0
+Occlusion,0.1,with checks,One-Class SVM,crossfield,7-42,0.9527426160337553,0.6666666666666666,0.0
+Occlusion,0.1,with checks,One-Class SVM,crossfield,7-123,0.9044723098187157,1.0,1.0
+Occlusion,0.1,with checks,One-Class SVM,crossfield,42-123,0.9174772456277974,0.6666666666666666,0.0
+Occlusion,0.1,with checks,One-Class SVM,duplicate,7-42,0.9598706263063299,0.6666666666666666,1.0
+Occlusion,0.1,with checks,One-Class SVM,duplicate,7-123,0.9046323875193345,1.0,1.0
+Occlusion,0.1,with checks,One-Class SVM,duplicate,42-123,0.8592212237911853,0.6666666666666666,1.0
+Occlusion,0.1,with checks,One-Class SVM,missing,7-42,0.8986874487284661,1.0,0.0
+Occlusion,0.1,with checks,One-Class SVM,missing,7-123,0.7867104183757179,1.0,0.0
+Occlusion,0.1,with checks,One-Class SVM,missing,42-123,0.8732567678424941,1.0,0.0
+Occlusion,0.1,with checks,One-Class SVM,numerical,7-42,0.9092827004219408,0.6666666666666666,1.0
+Occlusion,0.1,with checks,One-Class SVM,numerical,7-123,0.9194092827004219,1.0,1.0
+Occlusion,0.1,with checks,One-Class SVM,numerical,42-123,0.7843881856540085,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Random Forest,balance,7-42,0.47817248020543557,0.42857142857142855,1.0
+Occlusion,0.1,with checks,Random Forest,balance,7-123,0.46174425090480664,0.1111111111111111,1.0
+Occlusion,0.1,with checks,Random Forest,balance,42-123,0.2729802048802229,0.1111111111111111,1.0
+Occlusion,0.1,with checks,Random Forest,categorical,7-42,0.9059071729957806,0.6666666666666666,0.0
+Occlusion,0.1,with checks,Random Forest,categorical,7-123,0.8423842291818096,0.6666666666666666,0.0
+Occlusion,0.1,with checks,Random Forest,categorical,42-123,0.8318963777228725,1.0,1.0
+Occlusion,0.1,with checks,Random Forest,crossfield,7-42,0.7033129352184004,0.6666666666666666,0.0
+Occlusion,0.1,with checks,Random Forest,crossfield,7-123,0.6657622252171008,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Random Forest,crossfield,42-123,0.4356248202026992,0.42857142857142855,0.0
+Occlusion,0.1,with checks,Random Forest,duplicate,7-42,0.7078206951817185,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Random Forest,duplicate,7-123,0.7100363791996578,0.6666666666666666,1.0
+Occlusion,0.1,with checks,Random Forest,duplicate,42-123,0.3616133539471295,0.42857142857142855,1.0
+Occlusion,0.1,with checks,Random Forest,missing,7-42,0.8995077932731748,1.0,0.0
+Occlusion,0.1,with checks,Random Forest,missing,7-123,0.9322120857143724,1.0,0.0
+Occlusion,0.1,with checks,Random Forest,missing,42-123,0.9541585528588032,1.0,0.0
+Occlusion,0.1,with checks,Random Forest,numerical,7-42,0.4759496593796324,1.0,1.0
+Occlusion,0.1,with checks,Random Forest,numerical,7-123,0.6648138999374018,1.0,1.0
+Occlusion,0.1,with checks,Random Forest,numerical,42-123,0.6807387900710175,1.0,1.0
+Occlusion,0.1,with checks,XGBoost,balance,7-42,0.6431952938131854,0.25,1.0
+Occlusion,0.1,with checks,XGBoost,balance,7-123,0.4647746814882949,0.25,1.0
+Occlusion,0.1,with checks,XGBoost,balance,42-123,0.4852769338630522,0.25,1.0
+Occlusion,0.1,with checks,XGBoost,categorical,7-42,0.6087006472954071,0.42857142857142855,0.0
+Occlusion,0.1,with checks,XGBoost,categorical,7-123,0.5152720890334866,0.42857142857142855,0.0
+Occlusion,0.1,with checks,XGBoost,categorical,42-123,0.5839536448420487,0.6666666666666666,1.0
+Occlusion,0.1,with checks,XGBoost,crossfield,7-42,0.5906585294610258,0.25,0.0
+Occlusion,0.1,with checks,XGBoost,crossfield,7-123,0.5783301809830421,0.25,1.0
+Occlusion,0.1,with checks,XGBoost,crossfield,42-123,0.6535484474814746,0.6666666666666666,0.0
+Occlusion,0.1,with checks,XGBoost,duplicate,7-42,0.34705445724462736,0.1111111111111111,1.0
+Occlusion,0.1,with checks,XGBoost,duplicate,7-123,0.49525268876069223,0.1111111111111111,1.0
+Occlusion,0.1,with checks,XGBoost,duplicate,42-123,0.2955607476635514,0.25,1.0
+Occlusion,0.1,with checks,XGBoost,missing,7-42,0.6687394097133155,1.0,0.0
+Occlusion,0.1,with checks,XGBoost,missing,7-123,0.6905395086518971,1.0,0.0
+Occlusion,0.1,with checks,XGBoost,missing,42-123,0.7930936361225166,1.0,0.0
+Occlusion,0.1,with checks,XGBoost,numerical,7-42,0.42422888700356015,0.25,1.0
+Occlusion,0.1,with checks,XGBoost,numerical,7-123,0.6305830341163142,0.25,1.0
+Occlusion,0.1,with checks,XGBoost,numerical,42-123,0.3502336448598131,0.42857142857142855,1.0
