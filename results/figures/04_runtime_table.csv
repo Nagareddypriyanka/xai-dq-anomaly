@@ -1,0 +1,11 @@
+model,features,prauc,minutes
+Isolation Forest,raw only,0.048,0.107
+Isolation Forest,with checks,0.119,0.106
+LOF,raw only,0.263,11.825
+LOF,with checks,0.092,14.813
+One-Class SVM,raw only,0.08,73.166
+One-Class SVM,with checks,0.644,88.04
+Random Forest,raw only,0.395,1.128
+Random Forest,with checks,1.0,0.972
+XGBoost,raw only,0.618,0.097
+XGBoost,with checks,1.0,0.085
