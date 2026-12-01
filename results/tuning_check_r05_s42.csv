@@ -1,0 +1,11 @@
+features,model,best setting,PR-AUC default,PR-AUC tuned,change
+raw only,Random Forest,"{'n_estimators': 300, 'max_depth': 10}",0.23845189459680205,0.2851558767994889,0.046703982202686845
+raw only,XGBoost,"{'max_depth': 3, 'learning_rate': 0.3}",0.4847812761704593,0.5190239370363139,0.03424266086585459
+raw only,Isolation Forest,"{'n_estimators': 100, 'max_features': 0.5}",0.046013102015785026,0.04500923405836281,-0.0010038679574222165
+raw only,LOF,{'n_neighbors': 5},0.13157015537839875,0.14273267343212104,0.011162518053722287
+raw only,One-Class SVM,{'gamma': 0.1},0.07288074138986693,0.08910014811685983,0.016219406726992902
+with checks,Random Forest,"{'n_estimators': 100, 'max_depth': None}",1.0,0.9999999999999999,-1.1102230246251565e-16
+with checks,XGBoost,"{'max_depth': 10, 'learning_rate': 0.3}",1.0,1.0,0.0
+with checks,Isolation Forest,"{'n_estimators': 100, 'max_features': 0.5}",0.0913179510005041,0.1618593253044799,0.0705413743039758
+with checks,LOF,{'n_neighbors': 100},0.08180402769502168,0.2974280782710702,0.21562405057604853
+with checks,One-Class SVM,{'gamma': 0.001},0.6085956910347632,0.6530239549913837,0.04442826395662047
