@@ -33,6 +33,7 @@ Enterprise transaction data contains data-quality errors such as missing values,
 
 | Check | Notebook | Result |
 | --- | --- | --- |
+| Clean baseline on the full data | 01F | 0 missing, 0 duplicates, 0 balance errors on all 1,088,589 rows |
 | Injected labels are correct on the full data | 02F | Every error changes exactly one column; each check fires on its own error type |
 | 50k sample vs full data | 04 | Same ranking of models |
 | Retraining and 50k subsample for explaining unsupervised models | 06C | Same models reproduced; 99% same top column |
@@ -58,6 +59,7 @@ results/                 tables and figures produced by the notebooks and pipeli
 | Notebook | Purpose |
 | --- | --- |
 | 01_EDA | Data understanding, metadata screening, quality checks, correlations |
+| 01F_Full_Data_EDA | The same EDA and quality checks on all 1.09M rows |
 | 02_Injection | Error injection on the 50k sample |
 | 02F_Full_Data_Labels | Label validation on the full data |
 | 03_Baseline | First run of the five models, two feature sets, timing |
